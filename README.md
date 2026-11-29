@@ -69,6 +69,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [62-16935-6f7cd77](62-16935-6f7cd77/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `6f7cd77` | Withdrawing a moved-away nested context leaves its deleted files and directories in the surviving parent's watch snapshot. |
 | [63-16935-ae6142f](63-16935-ae6142f/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `ae6142f` | Withdrawing a batch of absent directory dependencies repeatedly scans all retained contexts and delays the next watch notification. |
 | [64-16935-52e5461](64-16935-52e5461/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `52e5461` | Moving a package can leave deleted templates in the emitted manifest when a nested context contains an extra separator. |
+| [65-16947-77547f9](65-16947-77547f9/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `77547f9` | Withdrawing a former directory subscription erases a template from a still-watched parent's manifest. |
+| [66-16947-77547f9](66-16947-77547f9/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `77547f9` | Directory metadata events walk every resolver candidate and delay delivery of an unrelated source edit. |
+| [67-16947-77547f9](67-16947-77547f9/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `77547f9` | A rebuild during dependency registration reports an edited file as changed but omits its timestamp. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
