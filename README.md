@@ -56,6 +56,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [49-16935-d5a236e](49-16935-d5a236e/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `d5a236e` | A POSIX context file ending in a literal backslash gets a timestamp under a nonexistent filename. |
 | [50-16935-d5a236e](50-16935-d5a236e/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `d5a236e` | A missing dependency created as a directory is reported changed but still listed as missing. |
 | [51-16935-d5a236e](51-16935-d5a236e/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `d5a236e` | Removing an empty nested context registered with a trailing slash adds the deleted child to changedFiles. |
+| [52-16935-fc99651](52-16935-fc99651/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `fc99651` | Withdrawing a parent context makes a retained, present directory read as a missing dependency. |
+| [53-16935-fc99651](53-16935-fc99651/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `fc99651` | Reapplying a directory's existing permissions produces a redundant change after it appears as a missing dependency. |
+| [54-16935-fc99651](54-16935-fc99651/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `fc99651` | Capturing a timestamp snapshot reads each registered record twice and takes longer on a large watch graph. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
