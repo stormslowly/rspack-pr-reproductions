@@ -61,6 +61,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [54-16935-fc99651](54-16935-fc99651/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `fc99651` | Capturing a timestamp snapshot reads each registered record twice and takes longer on a large watch graph. |
 | [55-16935-82c616b](55-16935-82c616b/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `82c616b` | Edits to a context-only template stop rebuilding an asset after the path switches from file to directory and back. |
 | [56-16935-82c616b](56-16935-82c616b/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `82c616b` | Withdrawing a directory symlink's context before its parent discards the timestamp of its surviving file subscription. |
+| [57-16935-c87af0c](57-16935-c87af0c/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `c87af0c` | Scanning a newly arrived missing directory can consume its only live notification and leave a fallback asset on disk. |
+| [58-16935-c87af0c](58-16935-c87af0c/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `c87af0c` | Retargeting a directory symlink during context withdrawal updates its timestamp without notifying its surviving parent. |
+| [59-16935-c87af0c](59-16935-c87af0c/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `c87af0c` | With symlink following enabled, withdrawing a link to a sibling directory before its parent erases a retained file timestamp. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
