@@ -68,6 +68,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [61-16935-7fc7575](61-16935-7fc7575/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `7fc7575` | Replacing a directory symlink with a real directory during context withdrawal suppresses the surviving parent's change notification. |
 | [62-16935-6f7cd77](62-16935-6f7cd77/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `6f7cd77` | Withdrawing a moved-away nested context leaves its deleted files and directories in the surviving parent's watch snapshot. |
 | [63-16935-ae6142f](63-16935-ae6142f/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `ae6142f` | Withdrawing a batch of absent directory dependencies repeatedly scans all retained contexts and delays the next watch notification. |
+| [64-16935-52e5461](64-16935-52e5461/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `52e5461` | Moving a package can leave deleted templates in the emitted manifest when a nested context contains an extra separator. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
