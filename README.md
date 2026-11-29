@@ -59,6 +59,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [52-16935-fc99651](52-16935-fc99651/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `fc99651` | Withdrawing a parent context makes a retained, present directory read as a missing dependency. |
 | [53-16935-fc99651](53-16935-fc99651/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `fc99651` | Reapplying a directory's existing permissions produces a redundant change after it appears as a missing dependency. |
 | [54-16935-fc99651](54-16935-fc99651/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `fc99651` | Capturing a timestamp snapshot reads each registered record twice and takes longer on a large watch graph. |
+| [55-16935-82c616b](55-16935-82c616b/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `82c616b` | Edits to a context-only template stop rebuilding an asset after the path switches from file to directory and back. |
+| [56-16935-82c616b](56-16935-82c616b/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `82c616b` | Withdrawing a directory symlink's context before its parent discards the timestamp of its surviving file subscription. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
