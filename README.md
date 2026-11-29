@@ -64,6 +64,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [57-16935-c87af0c](57-16935-c87af0c/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `c87af0c` | Scanning a newly arrived missing directory can consume its only live notification and leave a fallback asset on disk. |
 | [58-16935-c87af0c](58-16935-c87af0c/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `c87af0c` | Retargeting a directory symlink during context withdrawal updates its timestamp without notifying its surviving parent. |
 | [59-16935-c87af0c](59-16935-c87af0c/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `c87af0c` | With symlink following enabled, withdrawing a link to a sibling directory before its parent erases a retained file timestamp. |
+| [60-16935-7fc7575](60-16935-7fc7575/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `7fc7575` | Moving a tree over a formerly watched file can omit its new index from modifiedFiles and leave fallback content in the rebuilt bundle. |
+| [61-16935-7fc7575](61-16935-7fc7575/CLAUDE_REPRO_STEPS.md) | [#16935](https://github.com/web-infra-dev/rspack/pull/16935) | `7fc7575` | Replacing a directory symlink with a real directory during context withdrawal suppresses the surviving parent's change notification. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
