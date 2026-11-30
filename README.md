@@ -84,6 +84,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [77-16947-ffd8e69](77-16947-ffd8e69/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `ffd8e69` | Withdrawing resolver misses under a retained context calls the JS ignore predicate again for each path and parent. |
 | [78-16947-ffd8e69](78-16947-ffd8e69/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `ffd8e69` | Withdrawing a linked file subscription makes a still-existing file read as absent to its retained missing subscription. |
 | [79-16958-a75c2bf](79-16958-a75c2bf/CLAUDE_REPRO_STEPS.md) | [#16958](https://github.com/web-infra-dev/rspack/pull/16958) | `a75c2bf` | A new event from the parent scan lets the child removal-time test pass after the watcher clears the timestamp. |
+| [80-16947-a81df46](80-16947-a81df46/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `a81df46` | Saving a nested template during its initial context scan leaves the emitted asset stale. |
+| [81-16947-a81df46](81-16947-a81df46/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `a81df46` | Restoring an absent context as a directory symlink still emits a fallback after unrelated source rebuilds. |
+| [82-16947-a81df46](82-16947-a81df46/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `a81df46` | Rewatching an unchanged Linux context replaces every child inotify watch and can lose a real edit. |
+| [83-16947-a81df46](83-16947-a81df46/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `a81df46` | Registering many missing dependencies in one parent takes quadratic grouping work and delays the first notification. |
 
 Cases 01 and 02 support checking saved evidence with Node.js 22 or newer.
 
