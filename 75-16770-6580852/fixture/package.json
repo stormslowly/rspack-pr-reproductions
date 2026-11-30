@@ -1,0 +1,5 @@
+{
+  "name": "app",
+  "imports": { "#transport": ["transport/native.js", "./browser.js"] },
+  "browser": { "transport/native.js": "./browser.js" }
+}

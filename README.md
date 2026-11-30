@@ -78,18 +78,22 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [71-16947-59c70ba](71-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | An absent optional directory reuses a deleted workspace file’s timestamp in the compiler file table. |
 | [72-16947-59c70ba](72-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | Replacing a child context with its parent clears the last removal time and revives a cached manifest entry. |
 | [73-16958-2b79256](73-16958-2b79256/CLAUDE_REPRO_STEPS.md) | [#16958](https://github.com/web-infra-dev/rspack/pull/16958) | `2b79256` | A five-second timeout lets the mid-registration test pass a watcher known to omit the edited file's timestamp. |
+| [74-16770-6580852](74-16770-6580852/CLAUDE_REPRO_STEPS.md) | [#16770](https://github.com/web-infra-dev/rspack/pull/16770) | `6580852` | An ignored sibling file disables a package whose main field explicitly selects a directory. |
+| [75-16770-6580852](75-16770-6580852/CLAUDE_REPRO_STEPS.md) | [#16770](https://github.com/web-infra-dev/rspack/pull/16770) | `6580852` | An imports array disables a browser implementation that the same external request resolves to directly. |
 
-The two #16770 cases support checking saved evidence with Node.js 22 or newer.
+Cases 01 and 02 support checking saved evidence with Node.js 22 or newer.
 
 ```sh
 node <case-dir>/verify.mjs
 ```
 
-To repeat the live comparisons for PR #16770, follow the setup in either case and run both verifiers with the downloaded bindings.
+To repeat the live comparisons for PR #16770, follow one case's setup and run the four verifiers with the downloaded bindings.
 
 ```sh
 node 01-16770-6580852/verify.mjs --live "$work/base/$file" "$work/head/$file"
 node 02-16770-6580852/verify.mjs --live "$work/base/$file" "$work/head/$file"
+node 74-16770-6580852/verify.mjs --live "$work/base/$file" "$work/head/$file"
+node 75-16770-6580852/verify.mjs --live "$work/base/$file" "$work/head/$file"
 ```
 
 ## Repeating the native watcher comparisons
