@@ -74,6 +74,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [67-16947-77547f9](67-16947-77547f9/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `77547f9` | A rebuild during dependency registration reports an edited file as changed but omits its timestamp. |
 | [68-16947-ff0a43a](68-16947-ff0a43a/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `ff0a43a` | An edited regular file reads as missing and emits fallback CSS while its old directory subscription is still active. |
 | [69-16947-ff0a43a](69-16947-ff0a43a/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `ff0a43a` | A deleted file re-registered as missing reuses a stale timestamp after its explicit watch and its parent context retire. |
+| [70-16947-59c70ba](70-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | Deleting an optional directory during registration leaves its route enabled in the next rebuild. |
+| [71-16947-59c70ba](71-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | An absent optional directory reuses a deleted workspace file’s timestamp in the compiler file table. |
+| [72-16947-59c70ba](72-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | Replacing a child context with its parent clears the last removal time and revives a cached manifest entry. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
