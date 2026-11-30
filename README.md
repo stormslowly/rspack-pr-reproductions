@@ -77,6 +77,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [70-16947-59c70ba](70-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | Deleting an optional directory during registration leaves its route enabled in the next rebuild. |
 | [71-16947-59c70ba](71-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | An absent optional directory reuses a deleted workspace file’s timestamp in the compiler file table. |
 | [72-16947-59c70ba](72-16947-59c70ba/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `59c70ba` | Replacing a child context with its parent clears the last removal time and revives a cached manifest entry. |
+| [73-16958-2b79256](73-16958-2b79256/CLAUDE_REPRO_STEPS.md) | [#16958](https://github.com/web-infra-dev/rspack/pull/16958) | `2b79256` | A five-second timeout lets the mid-registration test pass a watcher known to omit the edited file's timestamp. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
