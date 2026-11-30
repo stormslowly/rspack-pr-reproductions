@@ -72,6 +72,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [65-16947-77547f9](65-16947-77547f9/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `77547f9` | Withdrawing a former directory subscription erases a template from a still-watched parent's manifest. |
 | [66-16947-77547f9](66-16947-77547f9/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `77547f9` | Directory metadata events walk every resolver candidate and delay delivery of an unrelated source edit. |
 | [67-16947-77547f9](67-16947-77547f9/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `77547f9` | A rebuild during dependency registration reports an edited file as changed but omits its timestamp. |
+| [68-16947-ff0a43a](68-16947-ff0a43a/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `ff0a43a` | An edited regular file reads as missing and emits fallback CSS while its old directory subscription is still active. |
+| [69-16947-ff0a43a](69-16947-ff0a43a/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `ff0a43a` | A deleted file re-registered as missing reuses a stale timestamp after its explicit watch and its parent context retire. |
 
 The two #16770 cases support checking saved evidence with Node.js 22 or newer.
 
