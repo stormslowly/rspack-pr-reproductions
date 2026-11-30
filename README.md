@@ -89,6 +89,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [82-16947-a81df46](82-16947-a81df46/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `a81df46` | Rewatching an unchanged Linux context replaces every child inotify watch and can lose a real edit. |
 | [83-16947-a81df46](83-16947-a81df46/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `a81df46` | Registering many missing dependencies in one parent takes quadratic grouping work and delays the first notification. |
 | [84-16972-ad59dcc](84-16972-ad59dcc/CLAUDE_REPRO_STEPS.md) | [#16972](https://github.com/web-infra-dev/rspack/pull/16972) | `ad59dcc` | A queued scan event can make the nested-context withdrawal test pass a watcher that retains a deleted template. |
+| [85-16972-1954e50](85-16972-1954e50/CLAUDE_REPRO_STEPS.md) | [#16972](https://github.com/web-infra-dev/rspack/pull/16972) | `1954e50` | A delayed directory backfill can still make the nested-context withdrawal test pass after the disk marker callback. |
 
 Cases 01 and 02 support checking saved evidence with Node.js 22 or newer.
 
