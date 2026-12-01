@@ -1,0 +1,5 @@
+{
+  "name": "rspack-nested-context-alias",
+  "private": true,
+  "scripts": { "build": "rspack build --watch", "verify": "node verify.mjs" }
+}

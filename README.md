@@ -100,6 +100,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [93-16997-4e181e1](93-16997-4e181e1/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `4e181e1` | Moving a watched directory away and back can lose later edits to the restored inode. |
 | [94-16997-4e181e1](94-16997-4e181e1/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `4e181e1` | Registering multiple directory aliases per physical target repeatedly copies the alias table. |
 | [95-16997-4e181e1](95-16997-4e181e1/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `4e181e1` | Cleaning unregistered output files delays the next source edit by sweeping all active watches on every removal. |
+| [96-16997-a11bac6](96-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | New logical aliases of a common package directory repeatedly copy its existing names. |
+| [97-16997-a11bac6](97-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | Renaming unrelated ordinary files delays the next source edit by scanning retained context subdirectories. |
+| [98-16997-a11bac6](98-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | Removing a child with its own aliases misses the retained parent directory alias and leaves the emitted manifest stale. |
+| [99-16997-a11bac6](99-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | An extra unrelated rename at the eviction cap reinstalls every live directory watch. |
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
