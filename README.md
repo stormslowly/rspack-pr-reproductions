@@ -90,6 +90,11 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [83-16947-a81df46](83-16947-a81df46/CLAUDE_REPRO_STEPS.md) | [#16947](https://github.com/web-infra-dev/rspack/pull/16947) | `a81df46` | Registering many missing dependencies in one parent takes quadratic grouping work and delays the first notification. |
 | [84-16972-ad59dcc](84-16972-ad59dcc/CLAUDE_REPRO_STEPS.md) | [#16972](https://github.com/web-infra-dev/rspack/pull/16972) | `ad59dcc` | A queued scan event can make the nested-context withdrawal test pass a watcher that retains a deleted template. |
 | [85-16972-1954e50](85-16972-1954e50/CLAUDE_REPRO_STEPS.md) | [#16972](https://github.com/web-infra-dev/rspack/pull/16972) | `1954e50` | A delayed directory backfill can still make the nested-context withdrawal test pass after the disk marker callback. |
+| [86-16997-f500d0f](86-16997-f500d0f/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `f500d0f` | Moving a generated tree hides the arrival of a missing dependency after its watch moves down the tree. |
+| [87-16997-f500d0f](87-16997-f500d0f/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `f500d0f` | Removing a context containing a symlink stops edits to a retained source file from being reported. |
+| [88-16997-f500d0f](88-16997-f500d0f/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `f500d0f` | Saving a template after the scan visited it and before its directory watch is installed loses the context change. |
+
+Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
 Cases 01 and 02 support checking saved evidence with Node.js 22 or newer.
 
