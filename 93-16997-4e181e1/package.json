@@ -1,0 +1,5 @@
+{
+  "name": "rspack-restored-directory-watch-check",
+  "private": true,
+  "scripts": { "build": "rspack build --watch", "verify": "node verify.mjs" }
+}

@@ -97,6 +97,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [90-16997-aab1b64](90-16997-aab1b64/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `aab1b64` | Replacing a context at the inotify quota fails even though the new set fits. |
 | [91-16997-aab1b64](91-16997-aab1b64/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `aab1b64` | Initial watch registration delays the first edit in a large context. |
 | [92-16997-aab1b64](92-16997-aab1b64/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `aab1b64` | Registering files in many distinct directories repeatedly searches occupied watch slots. |
+| [93-16997-4e181e1](93-16997-4e181e1/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `4e181e1` | Moving a watched directory away and back can lose later edits to the restored inode. |
+| [94-16997-4e181e1](94-16997-4e181e1/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `4e181e1` | Registering multiple directory aliases per physical target repeatedly copies the alias table. |
+| [95-16997-4e181e1](95-16997-4e181e1/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `4e181e1` | Cleaning unregistered output files delays the next source edit by sweeping all active watches on every removal. |
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
