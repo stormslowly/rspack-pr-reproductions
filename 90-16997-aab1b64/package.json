@@ -1,0 +1,5 @@
+{
+  "name": "rspack-context-budget-check",
+  "private": true,
+  "scripts": { "build": "rspack build --watch", "verify": "node verify.mjs" }
+}

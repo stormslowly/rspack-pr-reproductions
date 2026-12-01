@@ -93,6 +93,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [86-16997-f500d0f](86-16997-f500d0f/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `f500d0f` | Moving a generated tree hides the arrival of a missing dependency after its watch moves down the tree. |
 | [87-16997-f500d0f](87-16997-f500d0f/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `f500d0f` | Removing a context containing a symlink stops edits to a retained source file from being reported. |
 | [88-16997-f500d0f](88-16997-f500d0f/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `f500d0f` | Saving a template after the scan visited it and before its directory watch is installed loses the context change. |
+| [89-16997-aab1b64](89-16997-aab1b64/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `aab1b64` | Unlinking a scanned directory symlink stops updates from an explicitly retained source file. |
+| [90-16997-aab1b64](90-16997-aab1b64/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `aab1b64` | Replacing a context at the inotify quota fails even though the new set fits. |
+| [91-16997-aab1b64](91-16997-aab1b64/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `aab1b64` | Initial watch registration delays the first edit in a large context. |
+| [92-16997-aab1b64](92-16997-aab1b64/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `aab1b64` | Registering files in many distinct directories repeatedly searches occupied watch slots. |
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
