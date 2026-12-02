@@ -120,6 +120,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [113-17010-caff48e](113-17010-caff48e/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `caff48e` | An old directory observation overrides a newer registration that confirmed the same path is absent. |
 | [114-17010-38e0282](114-17010-38e0282/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `38e0282` | Withdrawing a symlink context after materializing its target drops a file covered by the retained parent. |
 | [115-17010-38e0282](115-17010-38e0282/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `38e0282` | A missing directory context with a trailing slash causes the bare key for an existing file to report absence. |
+| [116-17010-2484651](116-17010-2484651/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2484651` | Withdrawing an explicit child context adds an ignored intermediate directory to the nested watcher list. |
+| [117-17010-2484651](117-17010-2484651/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2484651` | A regular file replacing a removed directory symlink inherits the old link timestamp in the staged snapshot. |
+
+At `2484651`, cases 78 (PR #17010), 103–105 and 108–115 match their merge-base controls.
 
 At `38e0282`, cases 78 (PR #17010), 103–105 and 108–113 match their merge-base controls.
 
