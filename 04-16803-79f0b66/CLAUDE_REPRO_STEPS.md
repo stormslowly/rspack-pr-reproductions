@@ -33,3 +33,11 @@ gh run download 44908894098 -R web-infra-dev/rspack -n bindings-x86_64-unknown-l
 gh run download 44974533703 -R web-infra-dev/rspack -n bindings-x86_64-unknown-linux-gnu -D head
 node verify.mjs
 ```
+
+## Verified on PR 17007
+
+On the exact merge base `76104e68ee` and head `d94215103e`, adding a deep missing dependency to an existing shallow watch reported `EACCES` on both revisions. A subsequent write by name reached the previously registered file on the base. The head had already removed its kernel watch and missed the write. Both delivered the independent control edit. The optimized CI pair agreed. [Mode transition](https://github.com/web-infra-dev/rspack/blob/d94215103e3a6585e019ebc50515864b9c4fdd8b/crates/rspack_watcher/src/disk_watcher.rs#L124-L151) · [Linux binaries, revisions and setup](../README.md#repeating-the-pr-17007-comparisons)
+
+```sh
+node verify.mjs ../base-17007/rspack.linux-x64-gnu.node ../head-17007/rspack.linux-x64-gnu.node
+```

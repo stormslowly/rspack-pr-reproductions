@@ -31,3 +31,11 @@ gh run download 44908894098 -R web-infra-dev/rspack -n bindings-x86_64-unknown-l
 gh run download 45013328192 -R web-infra-dev/rspack -n bindings-x86_64-unknown-linux-gnu -D head
 node verify.mjs
 ```
+
+## Verified on PR 17007
+
+The exact merge base `76104e68ee` and head `d94215103e` initially reported a file edit through the outer context. When the nested directory switched to shallow mode, the base kept the deep directory's inotify watch and delivered both the immediate file and aggregated context events. The head lost the deep directory's watch and both events. Both delivered the independent control edit. The optimized CI pair agreed. [Retained patterns](https://github.com/web-infra-dev/rspack/blob/d94215103e3a6585e019ebc50515864b9c4fdd8b/crates/rspack_watcher/src/disk_watcher.rs#L160-L184) · [Linux binaries, revisions and setup](../README.md#repeating-the-pr-17007-comparisons)
+
+```sh
+node verify.mjs ../base-17007/rspack.linux-x64-gnu.node ../head-17007/rspack.linux-x64-gnu.node
+```

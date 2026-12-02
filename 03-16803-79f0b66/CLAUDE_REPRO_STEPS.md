@@ -33,3 +33,21 @@ gh run download 44908894098 -R web-infra-dev/rspack -n bindings-x86_64-unknown-l
 gh run download 44974533703 -R web-infra-dev/rspack -n bindings-x86_64-unknown-linux-gnu -D head
 node verify.mjs
 ```
+
+## Verified on PR 17007
+
+The parent-downgrade scenario reproduced on the exact merge base `76104e68ee` and head `d94215103e`. A direct subscription to `src/sub/entry.js` survives in Rspack, while its kernel watch disappears on the PR. Replacing the parent with a newly added child passed on both revisions. Downgrading a child beneath a retained recursive ancestor also lost coverage. [Reverse overlap](../07-16803-8103c48/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007) · [PR reconciliation](https://github.com/web-infra-dev/rspack/blob/d94215103e3a6585e019ebc50515864b9c4fdd8b/crates/rspack_watcher/src/disk_watcher.rs#L150-L184)
+
+`compiler-watch.mjs` exercises Rspack's public `compiler.watch` API with `experiments.nativeWatcher` and a loader that reads a file outside the entry directory. The second build withdraws one deep missing dependency. Editing the retained source then produces `NEW` on the base. On the PR the bundle stays `OLD` until an independent entry edit triggers a rebuild. Both exact-revision runs and the optimized CI comparison agreed. [Linux binaries, revisions and setup](../README.md#repeating-the-pr-17007-comparisons)
+
+From this case directory, install the JS package in a scratch directory and run the live compiler comparison.
+
+```sh
+case_dir="$PWD"
+base="$case_dir/../base-17007/rspack.linux-x64-gnu.node"
+head="$case_dir/../head-17007/rspack.linux-x64-gnu.node"
+scratch=$(mktemp -d)
+cd "$scratch"
+npm install --no-save --no-audit --no-fund @rspack/core@2.3.5
+node "$case_dir/compiler-watch.mjs" "$base" "$head"
+```

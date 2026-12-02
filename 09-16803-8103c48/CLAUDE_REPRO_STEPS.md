@@ -32,3 +32,19 @@ gh run download 44908894098 -R web-infra-dev/rspack -n bindings-x86_64-unknown-l
 gh run download 45013328192 -R web-infra-dev/rspack -n bindings-x86_64-unknown-linux-gnu -D head
 node verify.mjs
 ```
+
+## Verified on PR 17007
+
+Withdrawing deep missing dependencies downgrades every otherwise independent directory in the fixture. Rspack calls `unwatch` for each old recursive pattern. Each call searches the remaining descriptor map for descendants even though these directories have none. All expected descriptors are present after the batch. [Stale pattern selection](https://github.com/web-infra-dev/rspack/blob/d94215103e3a6585e019ebc50515864b9c4fdd8b/crates/rspack_watcher/src/disk_watcher.rs#L124-L141) · [notify 8.2.2 recursive unwatch](https://github.com/notify-rs/notify/blob/603674a8c7b7dfa396b2cc9925f75606a18bf295/notify/src/inotify.rs#L475-L502)
+
+| Directories | CI control medians (ms) | PR CI medians (ms) | Exact merge base dev median (ms) | PR dev median (ms) |
+| ---: | ---: | ---: | ---: | ---: |
+| 1,000 | 4.13 / 4.57 | 121.03 / 120.29 | 30.77 | 176.14 |
+| 2,000 | 8.63 / 8.94 | 426.38 / 420.34 | 65.92 | 558.23 |
+| 4,000 | 18.09 / 17.53 | 1,539.97 / 1,519.79 | 125.10 | 1,976.08 |
+
+Each median covers five updates after setup. The second CI measurement ran the head first. The phase being timed is one watcher registration in the binding owner thread. The optimized CI control `84628c28a3` differs from the exact merge base `76104e68ee` only in four documentation files. The head is `d94215103e` in all measurements. [Linux binaries, revisions and setup](../README.md#repeating-the-pr-17007-comparisons)
+
+```sh
+node verify.mjs ../base-17007/rspack.linux-x64-gnu.node ../head-17007/rspack.linux-x64-gnu.node
+```

@@ -106,6 +106,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [99-16997-a11bac6](99-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | An extra unrelated rename at the eviction cap reinstalls every live directory watch. |
 | [100-16961-bddafe5](100-16961-bddafe5/CLAUDE_REPRO_STEPS.md) | [#16961](https://github.com/web-infra-dev/rspack/pull/16961) | `bddafe5` | Cloning or posting the module resolution record throws when it contains lazy package metadata. |
 | [101-16961-bddafe5](101-16961-bddafe5/CLAUDE_REPRO_STEPS.md) | [#16961](https://github.com/web-infra-dev/rspack/pull/16961) | `bddafe5` | Node's console.dir prints empty or placeholder values for package metadata. |
+| [102-17007-d942151](102-17007-d942151/CLAUDE_REPRO_STEPS.md) | [#17007](https://github.com/web-infra-dev/rspack/pull/17007) | `d942151` | Retrying a missing generated directory can leave its parent unwatched and suppress the module’s return. |
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
@@ -147,3 +148,26 @@ node 08-16803-8103c48/verify.mjs "base/$file" "head-8103c48/$file"
 node 08-16803-8103c48/concurrent-edits.mjs "base/$file" "head-8103c48/$file"
 node 09-16803-8103c48/verify.mjs "base/$file" "head-8103c48/$file"
 ```
+
+## Repeating the PR 17007 comparisons
+
+Use the Linux x64 glibc binding and Node.js 22. The checked revisions were merge base `76104e68ee5c1147adacc7f2033fcc8a51954368` and PR head `d94215103e3a6585e019ebc50515864b9c4fdd8b`. Separate Linux worktrees and separate Cargo target directories produced the two development bindings with Rust `nightly-2026-11-13`, the dev profile, `DISABLE_PLUGIN=1`, `CARGO_INCREMENTAL=0` and `CARGO_PROFILE_DEV_DEBUG=0`. Their SHA-256 digests were `a4edcc819c5b5903301b198d50a8270eaca6992829de413db4ea1a43c235953d` and `fca18d2781081cc771b2145fb4a8b34696d0fc541647118a92833d0aabdb9924`, respectively.
+
+The optimized CI pair provides downloadable binaries. The PR job checked out the head directly. The control predates two documentation-only commits. [Control checkout](https://github.com/web-infra-dev/rspack/actions/runs/46799275243/job/143181235256) · [Changes between the control and merge base](https://github.com/web-infra-dev/rspack/compare/84628c28a3a19bcc82a431ad80a49301965305d7...76104e68ee5c1147adacc7f2033fcc8a51954368) · [PR checkout](https://github.com/web-infra-dev/rspack/actions/runs/46805373135/job/143201948234)
+
+| CI artifact | Commit | Binding SHA-256 |
+| --- | --- | --- |
+| [Control](https://github.com/web-infra-dev/rspack/actions/runs/46799275243/artifacts/15566260812) | `84628c28a3a19bcc82a431ad80a49301965305d7` | `54fefe309e02c027f218ec98e27d893b25b299523a9a58d95b5f4d04cd0a525e` |
+| [PR](https://github.com/web-infra-dev/rspack/actions/runs/46805373135/artifacts/15568027807) | `d94215103e3a6585e019ebc50515864b9c4fdd8b` | `bc1021e0f332b361706c01424a40cbc0fabfdfe926269fcac35c2517e577ef09` |
+
+From the reproduction repository root, fetch the binaries. Each case listed below includes its command.
+
+```sh
+gh run download 46799275243 -R web-infra-dev/rspack -n bindings-x86_64-unknown-linux-gnu -D base-17007
+gh run download 46805373135 -R web-infra-dev/rspack -n bindings-x86_64-unknown-linux-gnu -D head-17007
+```
+
+- [03. Retained source and stale compiled output](03-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007) and [07. Retained recursive ancestor](07-16803-8103c48/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007)
+- [08. Edits during a mode change](08-16803-8103c48/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007) and [04. Failed recursive upgrade](04-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007)
+- [102. Recovery when a generated directory moves during registration](102-17007-d942151/CLAUDE_REPRO_STEPS.md)
+- [09. Bulk mode-change timings](09-16803-8103c48/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007)
