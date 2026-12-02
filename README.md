@@ -129,6 +129,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 
 At `4049f79`, cases 78 (PR #17010), 103–105 and 108–119 match their merge-base controls.
 
+At `42632ec`, case 120 also matches the Rspack merge base. [Case 121 with the pinned Watchpack 2.6.4 control](121-17010-4049f79/watchpack-42632ec/CLAUDE_REPRO_STEPS.md) still differs on the staged Rspack state.
+
 At `92ce145`, cases 78 (PR #17010), 103–105 and 108–117 match their merge-base controls.
 
 At `2484651`, cases 78 (PR #17010), 103–105 and 108–115 match their merge-base controls.

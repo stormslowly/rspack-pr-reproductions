@@ -1,5 +1,7 @@
 # A completed removal is undone when asynchronous directory demotion resumes
 
+The same finding is still reproducible on PR #17010 at `42632ec458`. The deleted directory stays absent on Watchpack 2.6.4 and the legacy Rspack state. [Current fixture, Watchpack control and command](watchpack-42632ec/CLAUDE_REPRO_STEPS.md)
+
 Register `templates` and `templates/package/locales` as contexts. Initially `package` is a directory symlink and `followSymlinks` is disabled, so the root scan skips its contents while the separate `locales` context is valid. Materialize `package` by moving its target to the same path and withdraw only the `locales` subscription. This requires checking the intermediate `package` directory before reconnecting `locales` to `templates`.
 
 The `ignored` function accepts every path. On the reviewed revision it pauses at `package`, after demotion has checked `locales`. Delete the empty `locales` directory, wait for its real native removal notification, and deliver that notification to the corresponding state's removal operation before releasing the predicate. Read the directory timestamp table after removal, after withdrawal, and after a subsequent empty update.
