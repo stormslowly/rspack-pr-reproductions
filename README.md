@@ -122,6 +122,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [115-17010-38e0282](115-17010-38e0282/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `38e0282` | A missing directory context with a trailing slash causes the bare key for an existing file to report absence. |
 | [116-17010-2484651](116-17010-2484651/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2484651` | Withdrawing an explicit child context adds an ignored intermediate directory to the nested watcher list. |
 | [117-17010-2484651](117-17010-2484651/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2484651` | A regular file replacing a removed directory symlink inherits the old link timestamp in the staged snapshot. |
+| [118-17010-92ce145](118-17010-92ce145/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `92ce145` | Switching a watched child to its grandparent loses the file's live safe time across the new context scan. |
+| [119-17010-92ce145](119-17010-92ce145/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `92ce145` | Withdrawing an outer context reverts an already observed symlink timestamp while the link context remains active. |
+
+At `92ce145`, cases 78 (PR #17010), 103–105 and 108–117 match their merge-base controls.
 
 At `2484651`, cases 78 (PR #17010), 103–105 and 108–115 match their merge-base controls.
 
