@@ -104,6 +104,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [97-16997-a11bac6](97-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | Renaming unrelated ordinary files delays the next source edit by scanning retained context subdirectories. |
 | [98-16997-a11bac6](98-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | Removing a child with its own aliases misses the retained parent directory alias and leaves the emitted manifest stale. |
 | [99-16997-a11bac6](99-16997-a11bac6/CLAUDE_REPRO_STEPS.md) | [#16997](https://github.com/web-infra-dev/rspack/pull/16997) | `a11bac6` | An extra unrelated rename at the eviction cap reinstalls every live directory watch. |
+| [100-16961-bddafe5](100-16961-bddafe5/CLAUDE_REPRO_STEPS.md) | [#16961](https://github.com/web-infra-dev/rspack/pull/16961) | `bddafe5` | Cloning or posting the module resolution record throws when it contains lazy package metadata. |
+| [101-16961-bddafe5](101-16961-bddafe5/CLAUDE_REPRO_STEPS.md) | [#16961](https://github.com/web-infra-dev/rspack/pull/16961) | `bddafe5` | Node's console.dir prints empty or placeholder values for package metadata. |
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
