@@ -114,6 +114,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [107-17011-b4b36ce](107-17011-b4b36ce/CLAUDE_REPRO_STEPS.md) | [#17011](https://github.com/web-infra-dev/rspack/pull/17011) | `b4b36ce` | Allocative snapshots stop counting the buffers owned by a resolver’s in-memory filesystem. |
 | [108-17010-2884057](108-17010-2884057/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2884057` | Retiring the parent context while a missing dependency becomes a file loses its previously reported mtime. |
 | [109-17010-2884057](109-17010-2884057/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2884057` | The staged timestamp table reports a recreated explicit file as absent while its native event is pending. |
+| [110-17010-5727c9d](110-17010-5727c9d/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5727c9d` | Switching a deleted file to a missing dependency in one update retains its old timestamp. |
+| [111-17010-5727c9d](111-17010-5727c9d/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5727c9d` | A context with a trailing slash suppresses the separate timestamp entry for a known directory. |
+
+At `5727c9d`, the original inputs for cases 78 (PR #17010), 103–105, 108 and 109 all match their merge-base controls.
 
 On [#17010](https://github.com/web-infra-dev/rspack/pull/17010) at `2884057`, the original inputs for cases 103–105 match their controls. [Case 78’s linked-file input](78-16947-ffd8e69/pr-17010/CLAUDE_REPRO_STEPS.md) also applies to that revision’s staged subscription state.
 
