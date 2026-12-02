@@ -110,6 +110,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [103-17010-5d63be2](103-17010-5d63be2/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5d63be2` | Withdrawing the last file in fresh directories retains stale entries in the native watcher's ancestor index. |
 | [104-17010-5d63be2](104-17010-5d63be2/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5d63be2` | The staged timestamp snapshot reports a recreated directory as absent until its event is processed. |
 | [105-17010-5d63be2](105-17010-5d63be2/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5d63be2` | Moving a missing dependency to the file set in the same update marks an intervening write as already reported. |
+| [106-17011-b4b36ce](106-17011-b4b36ce/CLAUDE_REPRO_STEPS.md) | [#17011](https://github.com/web-infra-dev/rspack/pull/17011) | `b4b36ce` | Constructing a resolver with a filesystem that borrows a local counter no longer compiles. |
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
