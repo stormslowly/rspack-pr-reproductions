@@ -112,6 +112,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [105-17010-5d63be2](105-17010-5d63be2/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5d63be2` | Moving a missing dependency to the file set in the same update marks an intervening write as already reported. |
 | [106-17011-b4b36ce](106-17011-b4b36ce/CLAUDE_REPRO_STEPS.md) | [#17011](https://github.com/web-infra-dev/rspack/pull/17011) | `b4b36ce` | Constructing a resolver with a filesystem that borrows a local counter no longer compiles. |
 | [107-17011-b4b36ce](107-17011-b4b36ce/CLAUDE_REPRO_STEPS.md) | [#17011](https://github.com/web-infra-dev/rspack/pull/17011) | `b4b36ce` | Allocative snapshots stop counting the buffers owned by a resolver’s in-memory filesystem. |
+| [108-17010-2884057](108-17010-2884057/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2884057` | Retiring the parent context while a missing dependency becomes a file loses its previously reported mtime. |
+| [109-17010-2884057](109-17010-2884057/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `2884057` | The staged timestamp table reports a recreated explicit file as absent while its native event is pending. |
+
+On [#17010](https://github.com/web-infra-dev/rspack/pull/17010) at `2884057`, the original inputs for cases 103–105 match their controls. [Case 78’s linked-file input](78-16947-ffd8e69/pr-17010/CLAUDE_REPRO_STEPS.md) also applies to that revision’s staged subscription state.
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 

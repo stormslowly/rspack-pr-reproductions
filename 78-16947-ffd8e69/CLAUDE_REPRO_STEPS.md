@@ -1,5 +1,7 @@
 # Dropping an explicit file subscription clears the timestamp needed by a retained missing dependency
 
+The staged implementation on Rspack PR #17010 regresses this same subscription contract at `288405782c`. [Linux comparison and rerun command for PR #17010](pr-17010/CLAUDE_REPRO_STEPS.md)
+
 Two loaders consume the same path inside a linked workspace package with `followSymlinks: false`. A catalog loader looks for an optional directory named `theme` and registers the path as missing when no directory exists there. The workspace actually supplies a regular file at that path. A second loader reads it and registers an explicit file dependency. The parent templates context stays watched.
 
 An entry edit switches off the second loader's use of the file, leaving the catalog's missing dependency registered. A change to the replacement readiness input triggers a further rebuild. The asset plugin uses the file timestamp table to distinguish a known absence from an available theme. The verifier checks the actual dependency categories, the on-disk file, the snapshot and the emitted asset.
