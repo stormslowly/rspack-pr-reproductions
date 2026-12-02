@@ -107,6 +107,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [100-16961-bddafe5](100-16961-bddafe5/CLAUDE_REPRO_STEPS.md) | [#16961](https://github.com/web-infra-dev/rspack/pull/16961) | `bddafe5` | Cloning or posting the module resolution record throws when it contains lazy package metadata. |
 | [101-16961-bddafe5](101-16961-bddafe5/CLAUDE_REPRO_STEPS.md) | [#16961](https://github.com/web-infra-dev/rspack/pull/16961) | `bddafe5` | Node's console.dir prints empty or placeholder values for package metadata. |
 | [102-17007-d942151](102-17007-d942151/CLAUDE_REPRO_STEPS.md) | [#17007](https://github.com/web-infra-dev/rspack/pull/17007) | `d942151` | Retrying a missing generated directory can leave its parent unwatched and suppress the module’s return. |
+| [103-17010-5d63be2](103-17010-5d63be2/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5d63be2` | Withdrawing the last file in fresh directories retains stale entries in the native watcher's ancestor index. |
+| [104-17010-5d63be2](104-17010-5d63be2/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5d63be2` | The staged timestamp snapshot reports a recreated directory as absent until its event is processed. |
+| [105-17010-5d63be2](105-17010-5d63be2/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `5d63be2` | Moving a missing dependency to the file set in the same update marks an intervening write as already reported. |
 
 Cases [05](05-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) and [16](16-16803-1eb9e4f/CLAUDE_REPRO_STEPS.md#verified-on-pr-16997) also reproduce on [#16997](https://github.com/web-infra-dev/rspack/pull/16997) at `f500d0f`.
 
