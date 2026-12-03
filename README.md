@@ -131,6 +131,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [124-17035-38703cc](124-17035-38703cc/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `38703cc` | Context rescans repeatedly report an unchanged missing dependency as newly created. |
 | [125-17035-5667cf0](125-17035-5667cf0/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5667cf0` | A newly watched parent directory replays an already-reported change to a retained file. |
 | [126-17035-a8ab309](126-17035-a8ab309/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `a8ab309` | A context scan reports an existing file with a case-variant subscription as removed on case-insensitive APFS. |
+| [127-17035-a8ab309](127-17035-a8ab309/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `a8ab309` | An in-flight directory recovery reports a generated file as removed when a rebuild subscribes to it after the directory listing. |
 
 At `a8ab309`, cases 122–125 pass. The retained file in case 125 stays quiet until its next edit.
 
