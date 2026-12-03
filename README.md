@@ -127,6 +127,10 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [120-17010-4049f79](120-17010-4049f79/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `4049f79` | Adding and dropping a directory symlink context erases the scanned timestamp of a retained missing dependency. |
 | [121-17010-4049f79](121-17010-4049f79/CLAUDE_REPRO_STEPS.md) | [#17010](https://github.com/web-infra-dev/rspack/pull/17010) | `4049f79` | A directory removed during an async ignore callback is published as present when demotion resumes. |
 | [122-17035-5fdeebf](122-17035-5fdeebf/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5fdeebf` | An initially absent overlapping context appears before its parent scans, but its files remain missing from the scan result. |
+| [123-17035-38703cc](123-17035-38703cc/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `38703cc` | Completion of a retired scan clears a replacement watcher's live observation of a created directory. |
+| [124-17035-38703cc](124-17035-38703cc/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `38703cc` | Context rescans repeatedly report an unchanged missing dependency as newly created. |
+
+At `38703cc`, case 122 matches both its merge-base and Watchpack controls.
 
 At `4049f79`, cases 78 (PR #17010), 103–105 and 108–119 match their merge-base controls.
 
