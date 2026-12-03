@@ -129,6 +129,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [122-17035-5fdeebf](122-17035-5fdeebf/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5fdeebf` | An initially absent overlapping context appears before its parent scans, but its files remain missing from the scan result. |
 | [123-17035-38703cc](123-17035-38703cc/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `38703cc` | Completion of a retired scan clears a replacement watcher's live observation of a created directory. |
 | [124-17035-38703cc](124-17035-38703cc/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `38703cc` | Context rescans repeatedly report an unchanged missing dependency as newly created. |
+| [125-17035-5667cf0](125-17035-5667cf0/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5667cf0` | A newly watched parent directory replays an already-reported change to a retained file. |
+
+At `5667cf0`, cases 122–124 pass the Watchpack and merge-base controls.
 
 At `38703cc`, case 122 matches both its merge-base and Watchpack controls.
 
