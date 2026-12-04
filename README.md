@@ -133,6 +133,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [126-17035-a8ab309](126-17035-a8ab309/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `a8ab309` | A context scan reports an existing file with a case-variant subscription as removed on case-insensitive APFS. |
 | [127-17035-a8ab309](127-17035-a8ab309/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `a8ab309` | An in-flight directory recovery reports a generated file as removed when a rebuild subscribes to it after the directory listing. |
 | [128-17035-5aa1d03](128-17035-5aa1d03/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5aa1d03` | A file already watched as missing receives a false remove when a rebuild promotes it to a file during a recovery scan. |
+| [129-17035-f1a8e7e](129-17035-f1a8e7e/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f1a8e7e` | A change between a loader's read and watch registration can leave a stale bundle with the new scanner. |
+
+At `f1a8e7e`, the recovery scenarios in cases 127 and 128 pass, including the controls for real edits and removals.
 
 At `5aa1d03`, case 127 passes when the generated path has no earlier subscription. Case 128 exercises its earlier missing subscription.
 
