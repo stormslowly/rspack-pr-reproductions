@@ -1,0 +1,49 @@
+--- a/staged.inc
++++ b/staged.inc
+@@ -15 +15 @@
+-            Default::default(),
++            (vec![f.file.clone()], vec![]),
+@@ -38 +38 @@
+-            Default::default(),
++            (vec![], vec![f.file.clone()]),
+--- a/public.inc
++++ b/public.inc
+@@ -39 +39 @@
+-        (empty(), empty()),
++        (vec![f.file.clone()].into_iter(), empty()),
+@@ -67,0 +68 @@
++    let after_creation = log.0.lock().unwrap().len();
+@@ -71 +72 @@
+-        (empty(), empty()),
++        (empty(), vec![f.file.clone()].into_iter()),
+@@ -83 +84 @@
+-        .unwrap()
++        .unwrap()[after_creation..]
+--- a/watchpack.cjs
++++ b/watchpack.cjs
+@@ -51,0 +52 @@
++      missing: [file],
+--- a/compiler.cjs
++++ b/compiler.cjs
+@@ -31 +31 @@
+-   if(!source.includes("update")) return source;
++   if(!source.includes("update")) { this.addMissingDependency(file); return source; }
+@@ -88,0 +89,2 @@
++    if (!watchingNew) assert.ok(new Set(rest[0]).has(file));
++    if (watchingNew) assert.ok(!new Set(rest[0]).has(file));
+--- a/verify.mjs
++++ b/verify.mjs
+@@ -14 +14 @@
+-  const name = "review_17035_recovery_new_sub_" + mode;
++  const name = "review_17035_recovery_promoted_sub_" + mode;
+@@ -57,2 +57,2 @@
+-  head = "a8ab309451ac21ffdfc876118431204fa86d2d92",
+-  wired = "549a738e8a1b46f8364a0a74837e20666e7d075b";
++  head = "5aa1d036ee1d016f98ec26521bf4722e9151e41b",
++  wired = "610a1d459ce8091ba704a42e8eebb24692497d2e";
+@@ -68 +68 @@
+-    "5667cf0a4c1676edda0296db23755a3638007b85",
++    "a8ab309451ac21ffdfc876118431204fa86d2d92",
+@@ -70 +70 @@
+-    0,
++    1,
