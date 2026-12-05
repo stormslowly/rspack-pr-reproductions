@@ -139,6 +139,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [132-17035-3951788](132-17035-3951788/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `3951788` | Registering one ordinary file waits for a separate JavaScript ignore call for every sibling before delivering its initial change. |
 | [133-17035-3951788](133-17035-3951788/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `3951788` | A template deleted between a loader reading its directory and subscribing to it as a context remains in the emitted manifest. |
 | [134-17035-3951788](134-17035-3951788/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `3951788` | Deleting 1,024 more siblings during a build erases the removal needed when a loader first subscribes to a deleted file. |
+| [135-17035-b9eaff8](135-17035-b9eaff8/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `b9eaff8` | At 256 subdirectories below the sole context subscription, a file changed before registration is scanned but does not trigger a rebuild. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
