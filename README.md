@@ -135,6 +135,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [128-17035-5aa1d03](128-17035-5aa1d03/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5aa1d03` | A file already watched as missing receives a false remove when a rebuild promotes it to a file during a recovery scan. |
 | [129-17035-f1a8e7e](129-17035-f1a8e7e/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f1a8e7e` | A change between a loader's read and watch registration can leave a stale bundle with the new scanner. |
 | [130-17035-5644a10](130-17035-5644a10/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5644a10` | After dropping a context but retaining a sibling file, a subsequent build can miss an edit or creation before watch registration and keep a stale bundle. |
+| [131-17035-3951788](131-17035-3951788/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `3951788` | A newly subscribed symlink in an already scanned directory misses an external target edit during the build. |
+
+At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
 At `5644a10`, all four compiler scenarios from case 129 rebuild to the new contents after integration. Case 130 adds a prior context-removal round.
 
