@@ -136,6 +136,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [129-17035-f1a8e7e](129-17035-f1a8e7e/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f1a8e7e` | A change between a loader's read and watch registration can leave a stale bundle with the new scanner. |
 | [130-17035-5644a10](130-17035-5644a10/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `5644a10` | After dropping a context but retaining a sibling file, a subsequent build can miss an edit or creation before watch registration and keep a stale bundle. |
 | [131-17035-3951788](131-17035-3951788/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `3951788` | A newly subscribed symlink in an already scanned directory misses an external target edit during the build. |
+| [132-17035-3951788](132-17035-3951788/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `3951788` | Registering one ordinary file waits for a separate JavaScript ignore call for every sibling before delivering its initial change. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
