@@ -146,6 +146,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [139-17035-f939a4c](139-17035-f939a4c/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f939a4c` | Attaching a context to an already scanned directory misses a change to the directory's own mtime during the build. |
 | [140-17035-dd718ed](140-17035-dd718ed/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `dd718ed` | After a template is removed before initial watch registration, an automatic rebuild reports the context as changed but exports a stale context timestamp. |
 | [141-17035-854e7ac](141-17035-854e7ac/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `854e7ac` | A deletion below an implicitly watched subdirectory can leave a recursive context timestamp older than a cached manifest read. |
+| [142-17035-f4df827](142-17035-f4df827/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f4df827` | A deletion between reading a child directory mtime and installing its watch leaves the recursive manifest cache stale. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
