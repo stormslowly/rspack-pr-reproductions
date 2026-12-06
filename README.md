@@ -142,6 +142,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [135-17035-b9eaff8](135-17035-b9eaff8/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `b9eaff8` | At 256 subdirectories below the sole context subscription, a file changed before registration is scanned but does not trigger a rebuild. |
 | [136-17035-823d61b](136-17035-823d61b/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `823d61b` | On Windows a dot component in the subscribed context prevents a pre-registration edit from reaching it, even one directory below the root. |
 | [137-17035-f939a4c](137-17035-f939a4c/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f939a4c` | On Linux a newly created optional file is scanned but its missing dependency receives no notification when the subscription contains /./ or an extra slash. |
+| [138-17035-f939a4c](138-17035-f939a4c/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f939a4c` | Publishing a prepared optional directory by rename before registration can leave the fallback in the bundle. |
+| [139-17035-f939a4c](139-17035-f939a4c/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f939a4c` | Attaching a context to an already scanned directory misses a change to the directory's own mtime during the build. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
