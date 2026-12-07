@@ -149,6 +149,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [142-17035-f4df827](142-17035-f4df827/CLAUDE_REPRO_STEPS.md) | [#17035](https://github.com/web-infra-dev/rspack/pull/17035) | `f4df827` | A deletion between reading a child directory mtime and installing its watch leaves the recursive manifest cache stale. |
 | [143-17146-e3da332](143-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | A parent segment in a top-level directory symlink makes the watcher report edits to an unrelated directory. |
 | [144-17146-e3da332](144-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | A retained top-level file symlink keeps reporting its former target after an atomic retarget. |
+| [145-17146-e3da332](145-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | An injected logical-path event under a fixed symlink no longer invalidates its file subscription. |
+| [146-17146-e3da332](146-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | A missing dependency reached through a fixed symlink masks the initial removal of an explicit context. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
