@@ -153,6 +153,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [146-17146-e3da332](146-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | A missing dependency reached through a fixed symlink masks the initial removal of an explicit context. |
 | [147-17146-42c52c8](147-17146-42c52c8/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `42c52c8` | Removing an intermediate directory in a fixed context symlink target hides its disappearance and reports unrelated edits. |
 | [148-17146-90bd2f1](148-17146-90bd2f1/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `90bd2f1` | Withdrawing files below one shared directory symlink repeatedly scans its remaining subscribers. |
+| [149-17146-2f507cd](149-17146-2f507cd/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `2f507cd` | Adding aliases for a recently edited file replays one change per alias to every alias. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
