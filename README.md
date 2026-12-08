@@ -151,6 +151,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [144-17146-e3da332](144-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | A retained top-level file symlink keeps reporting its former target after an atomic retarget. |
 | [145-17146-e3da332](145-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | An injected logical-path event under a fixed symlink no longer invalidates its file subscription. |
 | [146-17146-e3da332](146-17146-e3da332/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `e3da332` | A missing dependency reached through a fixed symlink masks the initial removal of an explicit context. |
+| [147-17146-42c52c8](147-17146-42c52c8/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `42c52c8` | Removing an intermediate directory in a fixed context symlink target hides its disappearance and reports unrelated edits. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
