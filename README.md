@@ -155,6 +155,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [148-17146-90bd2f1](148-17146-90bd2f1/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `90bd2f1` | Withdrawing files below one shared directory symlink repeatedly scans its remaining subscribers. |
 | [149-17146-2f507cd](149-17146-2f507cd/CLAUDE_REPRO_STEPS.md) | [#17146](https://github.com/web-infra-dev/rspack/pull/17146) | `2f507cd` | Adding aliases for a recently edited file replays one change per alias to every alias. |
 | [150-17174-2ce74f4](150-17174-2ce74f4/CLAUDE_REPRO_STEPS.md) | [#17174](https://github.com/web-infra-dev/rspack/pull/17174) | `2ce74f4` | A single directory symlink below 64 nested subdirectories fails to resolve and caches the unresolved logical path. |
+| [151-16683-a5176af](151-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A tsconfig package extends loses its package map from the resolution dependencies. |
+| [152-16683-a5176af](152-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A shared tsconfig cache reuses the preset selected by another package map. |
+| [153-16683-a5176af](153-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A package imports alias fails for a file-valued package map entry. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
