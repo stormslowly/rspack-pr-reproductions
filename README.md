@@ -158,6 +158,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [151-16683-a5176af](151-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A tsconfig package extends loses its package map from the resolution dependencies. |
 | [152-16683-a5176af](152-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A shared tsconfig cache reuses the preset selected by another package map. |
 | [153-16683-a5176af](153-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A package imports alias fails for a file-valued package map entry. |
+| [154-16683-a5176af](154-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A self-reference resolves to a different package than Node.js with the same package map. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
