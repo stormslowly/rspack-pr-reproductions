@@ -160,6 +160,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [153-16683-a5176af](153-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A package imports alias fails for a file-valued package map entry. |
 | [154-16683-a5176af](154-16683-a5176af/CLAUDE_REPRO_STEPS.md) | [#16683](https://github.com/web-infra-dev/rspack/pull/16683) | `a5176af` | A self-reference resolves to a different package than Node.js with the same package map. |
 | [155-17343-04c4c09](155-17343-04c4c09/CLAUDE_REPRO_STEPS.md) | [#17343](https://github.com/web-infra-dev/rspack/pull/17343) | `04c4c09` | Retargeting a directory symlink silences edits to a separately watched file in the original directory on Linux. |
+| [156-17343-fe886b0](156-17343-fe886b0/CLAUDE_REPRO_STEPS.md) | [#17343](https://github.com/web-infra-dev/rspack/pull/17343) | `fe886b0` | Registering one large Linux context scans the growing watch map for every discovered child directory. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
