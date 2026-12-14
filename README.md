@@ -164,6 +164,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [157-17344-40be3ee](157-17344-40be3ee/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `40be3ee` | Restoring a moved intermediate directory loses a pending file subscription. |
 | [158-17344-40be3ee](158-17344-40be3ee/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `40be3ee` | Ignoring only the intermediate directory name loses a pending file subscription. |
 | [159-17344-07c299d](159-17344-07c299d/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `07c299d` | Restoring a directory symlink loses a pending subscription below the link on Linux. |
+| [160-17344-2f5e717](160-17344-2f5e717/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `2f5e717` | Creating an intermediate directory during initial Linux watch registration loses the pending file notification. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
