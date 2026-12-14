@@ -35,3 +35,10 @@ node verify.mjs "$BASE/target/debug/examples/dangling_parent_watch" "$HEAD_TREE/
 ```
 
 Verified on x86_64 Linux `5.15.120.bsk.3-amd64`, Node.js `v22.16.0`, and `rustc 1.97.1 (8bab26f4f 2026-07-14)` (the repository's pinned toolchain). The example calls `rspack_watcher::FsWatcher` directly and requires no Node binding.
+
+## Verified on `c4d2f25798`
+
+Re-verified against PR #17360 head `c4d2f257989e85af39c87084538a6a60f235a7b8` vs merge base `1d8ceb9dff1fda8e7eb4e6dc3bfa82ce54c2460d` on x86_64 Linux `5.15.120.bsk.3-amd64`, Node.js `v22.16.0`, `rustc 1.97.1 (8bab26f4f 2026-07-14)`. Two consecutive runs reproduced identically:
+
+- Merge base (`1d8ceb9dff`): `base: OK`
+- PR head (`c4d2f25798`): `head: ERROR: No path was found. about ["/tmp/rspack-dangling-parent-.../head/outer/sub2/link"]`
