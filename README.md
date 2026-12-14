@@ -178,6 +178,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [171-17383-90391d4](171-17383-90391d4/CLAUDE_REPRO_STEPS.md) | [#17383](https://github.com/web-infra-dev/rspack/pull/17383) | `90391d4` | An ignored file symlink target in a search-only directory breaks the next Linux watch cycle. |
 | [172-17383-a880376](172-17383-a880376/CLAUDE_REPRO_STEPS.md) | [#17383](https://github.com/web-infra-dev/rspack/pull/17383) | `a880376` | A context file symlink prevents recursive watches from being restored on Linux and macOS. |
 | [173-17382-512a4c8](173-17382-512a4c8/CLAUDE_REPRO_STEPS.md) | [#17382](https://github.com/web-infra-dev/rspack/pull/17382) | `512a4c8` | Re-registering a recovered file symlink on Linux drops the target watch even with an empty dependency delta. |
+| [174-17383-a880376](174-17383-a880376/CLAUDE_REPRO_STEPS.md) | [#17383](https://github.com/web-infra-dev/rspack/pull/17383) | `a880376` | Watching a context file symlink as a file dependency suppresses context notification on external target edits. |
+| [175-17383-a880376](175-17383-a880376/CLAUDE_REPRO_STEPS.md) | [#17383](https://github.com/web-infra-dev/rspack/pull/17383) | `a880376` | A non-ignored file symlink target in a search-only external directory breaks the next Linux watch cycle. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
