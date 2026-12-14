@@ -170,6 +170,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [163-17344-0ad3d64](163-17344-0ad3d64/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `0ad3d64` | A successful retry misses files in a generated directory restored before the retry. |
 | [164-17344-0ad3d64](164-17344-0ad3d64/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `0ad3d64` | Creating a dangling link after subscribing can leave its external target unwatched on subsequent registration. |
 | [165-17360-b7e4ca1](165-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `b7e4ca1` | Missing sibling directories repeatedly reinstall the same recursive Linux watch. |
+| [166-17360-b7e4ca1](166-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `b7e4ca1` | A dangling symlink parent with waiting children fails subsequent Linux `FsWatcher::watch()` with `PathNotFound`. |
+| [167-17360-b7e4ca1](167-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `b7e4ca1` | Re-arming descendants of a removed recursive watch scans them with `initial = true` and emits a spurious directory change on Linux. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
