@@ -266,3 +266,7 @@ gh run download 46805373135 -R web-infra-dev/rspack -n bindings-x86_64-unknown-l
 - [08. Edits during a mode change](08-16803-8103c48/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007) and [04. Failed recursive upgrade](04-16803-79f0b66/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007)
 - [102. Recovery when a generated directory moves during registration](102-17007-d942151/CLAUDE_REPRO_STEPS.md)
 - [09. Bulk mode-change timings](09-16803-8103c48/CLAUDE_REPRO_STEPS.md#verified-on-pr-17007)
+
+### PR 17360 at c4d2f25
+
+[Recursive parent reinstallation](165-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md#rechecked-on-c4d2f25) returned to the base syscall count. The [dangling parent error](166-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) and [extra context change](167-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) still reproduced on this head.

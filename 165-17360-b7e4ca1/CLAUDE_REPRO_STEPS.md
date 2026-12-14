@@ -30,3 +30,7 @@ node verify.mjs "$BASE/target/debug/examples/parent_watch" "$HEAD_TREE/target/de
 ```
 
 Verified on x86-64 Linux 5.15.120, Node.js 22.16.0, strace 6.1, and the repository's pinned nightly Rust toolchain. The example calls the Rust watcher directly and requires no Node binding.
+
+## Rechecked on c4d2f25
+
+On Linux the example was compiled separately at merge base `1d8ceb9dff1fda8e7eb4e6dc3bfa82ce54c2460d` and PR head `c4d2f257989e85af39c87084538a6a60f235a7b8` with rustc 1.102.0-nightly (8eb778d04). With the same parent_watch.rs fixture and strace restricted to inotify_add_watch, existing-0 received one call on both revisions. The earlier repeated subtree registration is fixed on this head.
