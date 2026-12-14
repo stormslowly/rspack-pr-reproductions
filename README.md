@@ -167,6 +167,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [160-17344-2f5e717](160-17344-2f5e717/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `2f5e717` | Creating an intermediate directory during initial Linux watch registration loses the pending file notification. |
 | [161-17344-102e13a](161-17344-102e13a/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `102e13a` | Moving a generated directory during watch registration makes later Linux watch requests fail. |
 | [162-17344-102e13a](162-17344-102e13a/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `102e13a` | A second watch request fails to pick up the newly created external target of a dangling directory symlink. |
+| [163-17344-0ad3d64](163-17344-0ad3d64/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `0ad3d64` | A successful retry misses files in a generated directory restored before the retry. |
+| [164-17344-0ad3d64](164-17344-0ad3d64/CLAUDE_REPRO_STEPS.md) | [#17344](https://github.com/web-infra-dev/rspack/pull/17344) | `0ad3d64` | Creating a dangling link after subscribing can leave its external target unwatched on subsequent registration. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
