@@ -172,6 +172,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [165-17360-b7e4ca1](165-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `b7e4ca1` | Missing sibling directories repeatedly reinstall the same recursive Linux watch. |
 | [166-17360-b7e4ca1](166-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `b7e4ca1` | A dangling symlink parent with waiting children fails subsequent Linux `FsWatcher::watch()` with `PathNotFound`. |
 | [167-17360-b7e4ca1](167-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `b7e4ca1` | Re-arming descendants of a removed recursive watch scans them with `initial = true` and emits a spurious directory change on Linux. |
+| [168-17360-731cf32](168-17360-731cf32/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `731cf32` | Creating a symlink to an already watched directory stops a retained real-path subscription from reporting edits on Linux. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
