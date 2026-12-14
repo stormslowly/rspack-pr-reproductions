@@ -174,6 +174,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [167-17360-b7e4ca1](167-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `b7e4ca1` | Re-arming descendants of a removed recursive watch scans them with `initial = true` and emits a spurious directory change on Linux. |
 | [168-17360-731cf32](168-17360-731cf32/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `731cf32` | Creating a symlink to an already watched directory stops a retained real-path subscription from reporting edits on Linux. |
 | [169-17360-731cf32](169-17360-731cf32/CLAUDE_REPRO_STEPS.md) | [#17360](https://github.com/web-infra-dev/rspack/pull/17360) | `731cf32` | Re-arming an already-watched nested subdirectory in the same `TreeScanner` pass drops initial `attach_events` for a newly subscribed parent context on Linux. |
+| [170-17383-2ed9452](170-17383-2ed9452/CLAUDE_REPRO_STEPS.md) | [#17383](https://github.com/web-infra-dev/rspack/pull/17383) | `2ed9452` | Adding a file symlink silences sibling edits under an existing directory symlink on Linux. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
