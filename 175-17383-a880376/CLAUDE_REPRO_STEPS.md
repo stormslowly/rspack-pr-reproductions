@@ -51,3 +51,7 @@ for tree in "$BASE" "$HEAD_TREE"; do
 done
 node verify.mjs "$BASE/target/debug/examples/unignored_search_only" "$HEAD_TREE/target/debug/examples/unignored_search_only"
 ```
+
+## Rechecked on `f9e30c4`
+
+Still reproduces identically against merge base `4d05e419f5d4407f152cabf29d11d832db6c5cdb` and PR head `f9e30c4fe2b157c802d99cacd61598ba27ef21ed` on Linux x86-64 (`base search-only`: `round=2 changed=true errors=0`; `head search-only`: `round=2 changed=false errors=1`, `Permission denied (os error 13)`).

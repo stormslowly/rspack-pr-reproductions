@@ -282,3 +282,7 @@ gh run download 46805373135 -R web-infra-dev/rspack -n bindings-x86_64-unknown-l
 ### PR 17360 at 27e79d6
 
 The [dangling parent case](166-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md#rechecked-on-27e79d6) passed on both revisions. The [extra context change](167-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md#rechecked-on-27e79d6) still reproduced in three runs on the head.
+
+### PR 17383 at f9e30c4
+
+After merging `#17401` (`4d05e41`), [case 172](172-17383-a880376/CLAUDE_REPRO_STEPS.md) passed on both revisions on Linux. [Case 174](174-17383-a880376/CLAUDE_REPRO_STEPS.md#rechecked-on-f9e30c4) and [case 175](175-17383-a880376/CLAUDE_REPRO_STEPS.md#rechecked-on-f9e30c4) still reproduced identically on `f9e30c4`.

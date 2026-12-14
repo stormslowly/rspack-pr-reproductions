@@ -50,3 +50,7 @@ for tree in "$BASE" "$HEAD_TREE"; do
 done
 node verify.mjs "$BASE/target/debug/examples/watched_link_dedup" "$HEAD_TREE/target/debug/examples/watched_link_dedup"
 ```
+
+## Rechecked on `f9e30c4`
+
+Still reproduces identically against merge base `4d05e419f5d4407f152cabf29d11d832db6c5cdb` and PR head `f9e30c4fe2b157c802d99cacd61598ba27ef21ed` on Linux x86-64 (`head ctx-only`: `has_ctx=true safe_advanced=true`; `head ctx+file`: `has_ctx=false safe_advanced=false`).
