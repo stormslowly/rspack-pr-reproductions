@@ -42,3 +42,7 @@ Re-verified against PR #17360 head `c4d2f257989e85af39c87084538a6a60f235a7b8` vs
 
 - Merge base (`1d8ceb9dff`): `base: OK`
 - PR head (`c4d2f25798`): `head: ERROR: No path was found. about ["/tmp/rspack-dangling-parent-.../head/outer/sub2/link"]`
+
+## Rechecked on 27e79d6
+
+Merge base `1d8ceb9dff1fda8e7eb4e6dc3bfa82ce54c2460d` and PR head `27e79d6172e5b5a5cf5b18685b17cd3d55389519` were built in separate worktrees on Linux with rustc 1.102.0-nightly (8eb778d04). The original dangling_parent_watch example returned OK in all three runs on each revision.

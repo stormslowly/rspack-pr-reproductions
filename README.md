@@ -270,3 +270,7 @@ gh run download 46805373135 -R web-infra-dev/rspack -n bindings-x86_64-unknown-l
 ### PR 17360 at c4d2f25
 
 [Recursive parent reinstallation](165-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md#rechecked-on-c4d2f25) returned to the base syscall count. The [dangling parent error](166-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) and [extra context change](167-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md) still reproduced on this head.
+
+### PR 17360 at 27e79d6
+
+The [dangling parent case](166-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md#rechecked-on-27e79d6) passed on both revisions. The [extra context change](167-17360-b7e4ca1/CLAUDE_REPRO_STEPS.md#rechecked-on-27e79d6) still reproduced in three runs on the head.
