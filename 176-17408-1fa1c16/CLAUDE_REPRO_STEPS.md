@@ -28,3 +28,7 @@ node verify.mjs "$BASE/target/debug/examples/recreated_parent_rewatch" "$HEAD_TR
 ```
 
 The verifier asserts the observed regression for both modes. To check a fix, expect `parent_watched=true recreated=true control=true` on the updated head as well.
+
+## Rechecked on d539a0c
+
+Rechecked on `#17408` commit `d539a0c24573f6067996ca3e4c2a743599b61149` on Linux: both `retained` and `dir-to-missing` modes returned `parent_watched=true recreated=true control=true` on both merge base and PR head.
