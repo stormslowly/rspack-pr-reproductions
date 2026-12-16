@@ -185,6 +185,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [178-17495-f55301f](178-17495-f55301f/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `f55301f` | Switching a parent symlink back before regenerating a file leaves the watcher listening to the previous directory. |
 | [179-17495-fa9b33b](179-17495-fa9b33b/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `fa9b33b` | Switching back while the entire output directory is missing loses notification of its regenerated file. |
 | [180-17495-fa9b33b](180-17495-fa9b33b/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `fa9b33b` | Switching back through a stable symlink alias leaves the file subscription on the previous version. |
+| [181-17495-d9746db](181-17495-d9746db/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `d9746db` | Switching back while a directory or file symlink is dangling keeps the watcher on the previous version. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
