@@ -183,6 +183,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [176-17408-1fa1c16](176-17408-1fa1c16/CLAUDE_REPRO_STEPS.md) | [#17408](https://github.com/web-infra-dev/rspack/pull/17408) | `1fa1c16` | Recreating a directory symlink target's parent loses recovery on the next Linux watch cycle. |
 | [177-17408-d539a0c](177-17408-d539a0c/CLAUDE_REPRO_STEPS.md) | [#17408](https://github.com/web-infra-dev/rspack/pull/17408) | `d539a0c` | Adding a context file symlink into a replaced temporary parent skips watching it and misses target edits on Linux. |
 | [178-17495-f55301f](178-17495-f55301f/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `f55301f` | Switching a parent symlink back before regenerating a file leaves the watcher listening to the previous directory. |
+| [179-17495-fa9b33b](179-17495-fa9b33b/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `fa9b33b` | Switching back while the entire output directory is missing loses notification of its regenerated file. |
+| [180-17495-fa9b33b](180-17495-fa9b33b/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `fa9b33b` | Switching back through a stable symlink alias leaves the file subscription on the previous version. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
