@@ -188,6 +188,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [181-17495-d9746db](181-17495-d9746db/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `d9746db` | Switching back while a directory or file symlink is dangling keeps the watcher on the previous version. |
 | [182-17495-271ca5a](182-17495-271ca5a/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `271ca5a` | Recreating a file symlink after a parent switch reports the restoration but loses later source edits. |
 | [183-17495-271ca5a](183-17495-271ca5a/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `271ca5a` | Recreating a directory symlink below a switched parent loses both the restoration and later file edits. |
+| [184-17496-d7481de](184-17496-d7481de/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `d7481de` | Switching back to a missing directory loses its recovery and keeps the previous directory active. |
+| [185-17496-d7481de](185-17496-d7481de/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `d7481de` | Switching a watched directory back through a stable alias leaves the watcher on the previous target. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
