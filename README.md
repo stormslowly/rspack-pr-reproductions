@@ -182,6 +182,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [175-17383-a880376](175-17383-a880376/CLAUDE_REPRO_STEPS.md) | [#17383](https://github.com/web-infra-dev/rspack/pull/17383) | `a880376` | A non-ignored file symlink target in a search-only external directory breaks the next Linux watch cycle. |
 | [176-17408-1fa1c16](176-17408-1fa1c16/CLAUDE_REPRO_STEPS.md) | [#17408](https://github.com/web-infra-dev/rspack/pull/17408) | `1fa1c16` | Recreating a directory symlink target's parent loses recovery on the next Linux watch cycle. |
 | [177-17408-d539a0c](177-17408-d539a0c/CLAUDE_REPRO_STEPS.md) | [#17408](https://github.com/web-infra-dev/rspack/pull/17408) | `d539a0c` | Adding a context file symlink into a replaced temporary parent skips watching it and misses target edits on Linux. |
+| [178-17495-f55301f](178-17495-f55301f/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `f55301f` | Switching a parent symlink back before regenerating a file leaves the watcher listening to the previous directory. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
