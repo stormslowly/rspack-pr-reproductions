@@ -203,6 +203,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [196-17496-5a5b147](196-17496-5a5b147/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `5a5b147` | Restoring a missing ancestor as a symlink leaves the watched subdirectory on its first destination. |
 | [197-17496-5a5b147](197-17496-5a5b147/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `5a5b147` | Creating a missing directory before two parent segments leaves the restored target unwatched. |
 | [198-17496-5a5b147](198-17496-5a5b147/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `5a5b147` | Scanning a missing intermediate directory turns a link change into a removal. |
+| [199-17499-007b9ab](199-17499-007b9ab/CLAUDE_REPRO_STEPS.md) | [#17499](https://github.com/web-infra-dev/rspack/pull/17499) | `007b9ab` | After a real directory replaces a symlink, edits to its former target still invalidate the context on macOS. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
