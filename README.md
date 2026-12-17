@@ -194,6 +194,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [187-17496-ab5e959](187-17496-ab5e959/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `ab5e959` | An unreachable directory symlink adds an unrelated directory to the snapshot and reports its edits. |
 | [188-17495-21e6180](188-17495-21e6180/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `21e6180` | Restoring a real package directory after unlinking it leaves the watcher on the temporary target. |
 | [189-17495-21e6180](189-17495-21e6180/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `21e6180` | Moving a package containing a file symlink back after a parent switch reports recovery but misses later edits. |
+| [190-17496-5c1670a](190-17496-5c1670a/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `5c1670a` | Creating a missing parent component leaves a directory link unmonitored. |
+| [191-17496-5c1670a](191-17496-5c1670a/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `5c1670a` | Restoring a real directory after a temporary symlink leaves the watcher on the temporary target. |
+| [192-17496-5c1670a](192-17496-5c1670a/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `5c1670a` | A missing directory that appears as a symlink keeps watching its first destination after a switch. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
