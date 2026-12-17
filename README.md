@@ -199,6 +199,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [192-17496-5c1670a](192-17496-5c1670a/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `5c1670a` | A missing directory that appears as a symlink keeps watching its first destination after a switch. |
 | [193-17499-de16060](193-17499-de16060/CLAUDE_REPRO_STEPS.md) | [#17499](https://github.com/web-infra-dev/rspack/pull/17499) | `de16060` | An edit inside an ignored output directory under a directory symlink triggers a context change on macOS. |
 | [194-17499-de16060](194-17499-de16060/CLAUDE_REPRO_STEPS.md) | [#17499](https://github.com/web-infra-dev/rspack/pull/17499) | `de16060` | Directory symlinks exhaust the shared FSEvents path limit and silence an independent file symlink. |
+| [195-17499-007b9ab](195-17499-007b9ab/CLAUDE_REPRO_STEPS.md) | [#17499](https://github.com/web-infra-dev/rspack/pull/17499) | `007b9ab` | One watcher’s directory symlinks prevent a second watcher from starting on macOS. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
