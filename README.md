@@ -192,6 +192,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [185-17496-d7481de](185-17496-d7481de/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `d7481de` | Switching a watched directory back through a stable alias leaves the watcher on the previous target. |
 | [186-17496-ab5e959](186-17496-ab5e959/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `ab5e959` | Retargeting an intermediate symlink reports a switch but keeps watching the previous directory. |
 | [187-17496-ab5e959](187-17496-ab5e959/CLAUDE_REPRO_STEPS.md) | [#17496](https://github.com/web-infra-dev/rspack/pull/17496) | `ab5e959` | An unreachable directory symlink adds an unrelated directory to the snapshot and reports its edits. |
+| [188-17495-21e6180](188-17495-21e6180/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `21e6180` | Restoring a real package directory after unlinking it leaves the watcher on the temporary target. |
+| [189-17495-21e6180](189-17495-21e6180/CLAUDE_REPRO_STEPS.md) | [#17495](https://github.com/web-infra-dev/rspack/pull/17495) | `21e6180` | Moving a package containing a file symlink back after a parent switch reports recovery but misses later edits. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
