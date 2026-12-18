@@ -206,6 +206,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [199-17499-007b9ab](199-17499-007b9ab/CLAUDE_REPRO_STEPS.md) | [#17499](https://github.com/web-infra-dev/rspack/pull/17499) | `007b9ab` | After a real directory replaces a symlink, edits to its former target still invalidate the context on macOS. |
 | [200-17564-dcb8a5b](200-17564-dcb8a5b/CLAUDE_REPRO_STEPS.md) | [#17564](https://github.com/web-infra-dev/rspack/pull/17564) | `dcb8a5b` | Moving in an ancestor directory that already contains a symlink hop leaves a pending file subscription unrefreshed. |
 | [201-17564-dcb8a5b](201-17564-dcb8a5b/CLAUDE_REPRO_STEPS.md) | [#17564](https://github.com/web-infra-dev/rspack/pull/17564) | `dcb8a5b` | Stale cached symlink content suppresses a same-mtime retarget back to the original target. |
+| [202-17661-0282d3d](202-17661-0282d3d/CLAUDE_REPRO_STEPS.md) | [#17661](https://github.com/web-infra-dev/rspack/pull/17661) | `0282d3d` | Reading timestamps in a Rust aggregate callback deadlocks the watcher and prevents close from completing. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
