@@ -207,6 +207,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [200-17564-dcb8a5b](200-17564-dcb8a5b/CLAUDE_REPRO_STEPS.md) | [#17564](https://github.com/web-infra-dev/rspack/pull/17564) | `dcb8a5b` | Moving in an ancestor directory that already contains a symlink hop leaves a pending file subscription unrefreshed. |
 | [201-17564-dcb8a5b](201-17564-dcb8a5b/CLAUDE_REPRO_STEPS.md) | [#17564](https://github.com/web-infra-dev/rspack/pull/17564) | `dcb8a5b` | Stale cached symlink content suppresses a same-mtime retarget back to the original target. |
 | [202-17661-0282d3d](202-17661-0282d3d/CLAUDE_REPRO_STEPS.md) | [#17661](https://github.com/web-infra-dev/rspack/pull/17661) | `0282d3d` | Reading timestamps in a Rust aggregate callback deadlocks the watcher and prevents close from completing. |
+| [203-17692-19adbfa](203-17692-19adbfa/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `19adbfa` | On Linux, restoring read access to a newly created context directory leaves its children unwatched. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
