@@ -216,6 +216,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [209-17759-217cead](209-17759-217cead/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `217cead` | Promoting a context with cyclic workspace links indexes the root package again and reports a change for the cyclic alias. |
 | [210-17759-1e1a817](210-17759-1e1a817/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `1e1a817` | After context promotion, restoring read access recovers old files but leaves new files unwatched on Linux. |
 | [211-17759-1e1a817](211-17759-1e1a817/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `1e1a817` | Replacing a cached child between attachment and rescan silently loses its snapshot and subsequent edits on Linux. |
+| [212-17759-1e1a817](212-17759-1e1a817/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `1e1a817` | Replacing a cached child with a link to an ignored sibling causes edits there to invalidate the context on Linux. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
