@@ -210,6 +210,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [203-17692-19adbfa](203-17692-19adbfa/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `19adbfa` | On Linux, restoring read access to a newly created context directory leaves its children unwatched. |
 | [204-17692-7dabdeb](204-17692-7dabdeb/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `7dabdeb` | Adding a sibling subscription during directory recovery causes a false remove callback for a restored, continuously watched file. |
 | [205-17692-0edc773](205-17692-0edc773/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `0edc773` | Restoring search permission on a parent leaves the child context unwatched on Linux. |
+| [206-17692-c5c8a51](206-17692-c5c8a51/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `c5c8a51` | Early restart in `check_before_apply` downgrades a queued `Initial` rescan during `stat_accepted_entries` to `Incremental`, leaving an existing subdirectory unwatched. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
