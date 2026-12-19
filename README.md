@@ -214,6 +214,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [207-17759-217cead](207-17759-217cead/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `217cead` | Promoting a file watch to a context reports an unchanged directory symlink and invalidates its parent. |
 | [208-17759-217cead](208-17759-217cead/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `217cead` | A delayed removal makes Linux context registration fail and lose edits under a surviving directory symlink. |
 | [209-17759-217cead](209-17759-217cead/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `217cead` | Promoting a context with cyclic workspace links indexes the root package again and reports a change for the cyclic alias. |
+| [210-17759-1e1a817](210-17759-1e1a817/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `1e1a817` | After context promotion, restoring read access recovers old files but leaves new files unwatched on Linux. |
+| [211-17759-1e1a817](211-17759-1e1a817/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `1e1a817` | Replacing a cached child between attachment and rescan silently loses its snapshot and subsequent edits on Linux. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
