@@ -211,6 +211,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [204-17692-7dabdeb](204-17692-7dabdeb/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `7dabdeb` | Adding a sibling subscription during directory recovery causes a false remove callback for a restored, continuously watched file. |
 | [205-17692-0edc773](205-17692-0edc773/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `0edc773` | Restoring search permission on a parent leaves the child context unwatched on Linux. |
 | [206-17692-c5c8a51](206-17692-c5c8a51/CLAUDE_REPRO_STEPS.md) | [#17692](https://github.com/web-infra-dev/rspack/pull/17692) | `c5c8a51` | Early restart in `check_before_apply` downgrades a queued `Initial` rescan during `stat_accepted_entries` to `Incremental`, leaving an existing subdirectory unwatched. |
+| [207-17759-217cead](207-17759-217cead/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `217cead` | Promoting a file watch to a context reports an unchanged directory symlink and invalidates its parent. |
+| [208-17759-217cead](208-17759-217cead/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `217cead` | A delayed removal makes Linux context registration fail and lose edits under a surviving directory symlink. |
+| [209-17759-217cead](209-17759-217cead/CLAUDE_REPRO_STEPS.md) | [#17759](https://github.com/web-infra-dev/rspack/pull/17759) | `217cead` | Promoting a context with cyclic workspace links indexes the root package again and reports a change for the cyclic alias. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
