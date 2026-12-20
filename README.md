@@ -224,6 +224,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [217-17781-fefc43b](217-17781-fefc43b/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `fefc43b` | The graph watcher delivers edits to a withdrawn file and leaves watch pending when a directory disappears during its first scan. |
 | [218-17780-d93a7a3](218-17780-d93a7a3/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `d93a7a3` | The graph loses a context removal across an ignored directory and masks a file removal when a separate missing path ends in a slash. |
 | [219-17781-88012df](219-17781-88012df/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `88012df` | The Node binding delivers a withdrawn file and omits two removal notifications. Cancelling an initial scan also leaves the Rust watch future pending. |
+| [220-17781-b46c84c](220-17781-b46c84c/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `b46c84c` | NativeWatcher sends new-file events and registration errors to the previous callbacks and misses a parent change across an ignored directory. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
