@@ -223,6 +223,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [216-17780-06ccaa9](216-17780-06ccaa9/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `06ccaa9` | Missing subscriptions suppress a required directory removal, fail to mask a trailing slash context and leave an ignored subtree watched. |
 | [217-17781-fefc43b](217-17781-fefc43b/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `fefc43b` | The graph watcher delivers edits to a withdrawn file and leaves watch pending when a directory disappears during its first scan. |
 | [218-17780-d93a7a3](218-17780-d93a7a3/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `d93a7a3` | The graph loses a context removal across an ignored directory and masks a file removal when a separate missing path ends in a slash. |
+| [219-17781-88012df](219-17781-88012df/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `88012df` | The Node binding delivers a withdrawn file and omits two removal notifications. Cancelling an initial scan also leaves the Rust watch future pending. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
