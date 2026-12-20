@@ -220,6 +220,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [213-17780-c675c13](213-17780-c675c13/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `c675c13` | The private graph engine emits a masked removal, watches an ignored ancestor and retains a deleted file timestamp across batch updates. |
 | [214-17780-a11ffb1](214-17780-a11ffb1/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `a11ffb1` | The private graph engine reports a restored directory as removed when registering a context before OS notifications arrive. |
 | [215-17780-6ff0454](215-17780-6ff0454/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `6ff0454` | An early scan emits a masked removal, a rejected parent stays watched and directory recovery drops a missing file notification. |
+| [216-17780-06ccaa9](216-17780-06ccaa9/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `06ccaa9` | Missing subscriptions suppress a required directory removal, fail to mask a trailing slash context and leave an ignored subtree watched. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
