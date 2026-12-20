@@ -226,6 +226,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [219-17781-88012df](219-17781-88012df/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `88012df` | The Node binding delivers a withdrawn file and omits two removal notifications. Cancelling an initial scan also leaves the Rust watch future pending. |
 | [220-17781-b46c84c](220-17781-b46c84c/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `b46c84c` | NativeWatcher sends new-file events and registration errors to the previous callbacks and misses a parent change across an ignored directory. |
 | [221-17781-f62b145](221-17781-f62b145/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `f62b145` | A failed watch update silences a retained dependency or reports an unchanged file when an edit arrives during registration. |
+| [222-17782-1bf3645](222-17782-1bf3645/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `1bf3645` | Switching the default watcher loses context and symlink notifications and reports a deletion after a failed watch. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
