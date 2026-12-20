@@ -221,6 +221,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [214-17780-a11ffb1](214-17780-a11ffb1/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `a11ffb1` | The private graph engine reports a restored directory as removed when registering a context before OS notifications arrive. |
 | [215-17780-6ff0454](215-17780-6ff0454/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `6ff0454` | An early scan emits a masked removal, a rejected parent stays watched and directory recovery drops a missing file notification. |
 | [216-17780-06ccaa9](216-17780-06ccaa9/CLAUDE_REPRO_STEPS.md) | [#17780](https://github.com/web-infra-dev/rspack/pull/17780) | `06ccaa9` | Missing subscriptions suppress a required directory removal, fail to mask a trailing slash context and leave an ignored subtree watched. |
+| [217-17781-fefc43b](217-17781-fefc43b/CLAUDE_REPRO_STEPS.md) | [#17781](https://github.com/web-infra-dev/rspack/pull/17781) | `fefc43b` | The graph watcher delivers edits to a withdrawn file and leaves watch pending when a directory disappears during its first scan. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
