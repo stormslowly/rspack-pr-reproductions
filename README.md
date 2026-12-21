@@ -230,6 +230,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [223-17782-52ea611](223-17782-52ea611/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `52ea611` | The default watcher misses an aged file moved in during initial scanning and reports changes for ignored edits and deep descendants of missing paths. |
 | [224-17782-41bcbb0](224-17782-41bcbb0/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `41bcbb0` | Quickly replacing a missing dependency with a different entry type reports a deletion even though the snapshot contains the replacement. |
 | [225-17782-1861474](225-17782-1861474/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `1861474` | With overlapping file and directory subscriptions, a fast file-to-directory swap delivers a stale context removal after the replacement. |
+| [226-17782-b83c74a](226-17782-b83c74a/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `b83c74a` | Replacing a directory retained by another subscription delivers a stale context removal after recovery. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
