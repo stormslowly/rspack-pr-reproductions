@@ -235,6 +235,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [228-17831-52dc298](228-17831-52dc298/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `52dc298` | Retargeting a context file symlink drops its timestamp and hides its subsequent removal. |
 | [229-17831-52dc298](229-17831-52dc298/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `52dc298` | An injected change for a virtual child no longer invalidates a directly watched directory symlink. |
 | [230-17831-52dc298](230-17831-52dc298/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `52dc298` | Rewatching a symlink replaced with the same old mtime still reports edits to the former target. |
+| [231-17831-24e63a6](231-17831-24e63a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `24e63a6` | A delayed symlink resolution overwrites a fresh subscription to the same logical file. |
+| [232-17831-24e63a6](232-17831-24e63a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `24e63a6` | Injecting a virtual child through a directory alias leaks the physical path and can invalidate the wrong directories. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
