@@ -231,6 +231,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [224-17782-41bcbb0](224-17782-41bcbb0/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `41bcbb0` | Quickly replacing a missing dependency with a different entry type reports a deletion even though the snapshot contains the replacement. |
 | [225-17782-1861474](225-17782-1861474/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `1861474` | With overlapping file and directory subscriptions, a fast file-to-directory swap delivers a stale context removal after the replacement. |
 | [226-17782-b83c74a](226-17782-b83c74a/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `b83c74a` | Replacing a directory retained by another subscription delivers a stale context removal after recovery. |
+| [227-17782-09b9394](227-17782-09b9394/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `09b9394` | Moving a populated directory into a watched context omits the change callback for files with preserved timestamps. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
