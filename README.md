@@ -232,6 +232,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [225-17782-1861474](225-17782-1861474/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `1861474` | With overlapping file and directory subscriptions, a fast file-to-directory swap delivers a stale context removal after the replacement. |
 | [226-17782-b83c74a](226-17782-b83c74a/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `b83c74a` | Replacing a directory retained by another subscription delivers a stale context removal after recovery. |
 | [227-17782-09b9394](227-17782-09b9394/CLAUDE_REPRO_STEPS.md) | [#17782](https://github.com/web-infra-dev/rspack/pull/17782) | `09b9394` | Moving a populated directory into a watched context omits the change callback for files with preserved timestamps. |
+| [228-17831-52dc298](228-17831-52dc298/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `52dc298` | Retargeting a context file symlink drops its timestamp and hides its subsequent removal. |
+| [229-17831-52dc298](229-17831-52dc298/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `52dc298` | An injected change for a virtual child no longer invalidates a directly watched directory symlink. |
+| [230-17831-52dc298](230-17831-52dc298/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `52dc298` | Rewatching a symlink replaced with the same old mtime still reports edits to the former target. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
