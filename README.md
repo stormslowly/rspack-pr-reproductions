@@ -237,6 +237,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [230-17831-52dc298](230-17831-52dc298/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `52dc298` | Rewatching a symlink replaced with the same old mtime still reports edits to the former target. |
 | [231-17831-24e63a6](231-17831-24e63a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `24e63a6` | A delayed symlink resolution overwrites a fresh subscription to the same logical file. |
 | [232-17831-24e63a6](232-17831-24e63a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `24e63a6` | Injecting a virtual child through a directory alias leaks the physical path and can invalidate the wrong directories. |
+| [233-17831-136dacb](233-17831-136dacb/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `136dacb` | One injected virtual child notifies both a directory alias and its parent and duplicates the raw callback. |
+| [234-17831-136dacb](234-17831-136dacb/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `136dacb` | A virtual change through a directory alias is replayed when its unchanged physical directory is added later. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
