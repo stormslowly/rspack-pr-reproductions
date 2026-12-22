@@ -243,6 +243,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [236-17831-d473e07](236-17831-d473e07/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `d473e07` | A context file symlink adds the external target and its unrelated siblings to the public timestamp table. |
 | [237-17831-e5578a6](237-17831-e5578a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `e5578a6` | Deleting a symlink target reports the link as changed when the context was registered first. |
 | [238-17831-e5578a6](238-17831-e5578a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `e5578a6` | An initially dangling file symlink invalidates the unchanged directory of its absent target. |
+| [239-17831-301e493](239-17831-301e493/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `301e493` | Adding a symlink to an already watched target changes how its deletion is classified. |
+| [240-17831-301e493](240-17831-301e493/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `301e493` | An initially dangling directory symlink invalidates the unchanged parent of its target. |
+| [241-17831-301e493](241-17831-301e493/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `301e493` | Rebinding a retained symlink replays an edit already consumed through the physical target. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
