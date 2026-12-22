@@ -254,6 +254,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [247-17831-f0c6fc5](247-17831-f0c6fc5/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f0c6fc5` | A cached symlink loop changes the initial classification of a missing child with registration order. |
 | [248-17831-f0c6fc5](248-17831-f0c6fc5/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f0c6fc5` | Breaking a symlink cycle can turn a real deletion into a change when a child is also subscribed. |
 | [249-17965-e5e92fe](249-17965-e5e92fe/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `e5e92fe` | Polling reports an unchanged file after its file subscription is withdrawn while its missing subscription remains. |
+| [250-17831-f907f0e](250-17831-f907f0e/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f907f0e` | Injecting a change for an existing file symlink in a watched directory no longer invalidates the directory. |
+| [251-17831-f907f0e](251-17831-f907f0e/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f907f0e` | An injected virtual child of a nested directory symlink also invalidates its independently watched outer alias. |
+| [252-17831-f907f0e](252-17831-f907f0e/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f907f0e` | An injected event through an unreachable symlink reports a removal for an unrelated missing dependency. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
