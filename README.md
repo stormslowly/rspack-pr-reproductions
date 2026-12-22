@@ -250,6 +250,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [243-17965-5bdb469](243-17965-5bdb469/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `5bdb469` | Polling emits changes for an unchanged directory registered as a missing dependency. |
 | [244-17831-697f46d](244-17831-697f46d/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `697f46d` | Swapping the destinations of two retained symlinks replays a consumed edit during re-registration. |
 | [245-17831-697f46d](245-17831-697f46d/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `697f46d` | A retained symlink replays a consumed event when its new chain includes an already watched hop. |
+| [246-17831-f0c6fc5](246-17831-f0c6fc5/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f0c6fc5` | An edit during an asynchronous symlink swap can fall between the old and new subscriptions. |
+| [247-17831-f0c6fc5](247-17831-f0c6fc5/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f0c6fc5` | A cached symlink loop changes the initial classification of a missing child with registration order. |
+| [248-17831-f0c6fc5](248-17831-f0c6fc5/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f0c6fc5` | Breaking a symlink cycle can turn a real deletion into a change when a child is also subscribed. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
