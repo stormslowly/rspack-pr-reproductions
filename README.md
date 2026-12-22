@@ -248,6 +248,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [241-17831-301e493](241-17831-301e493/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `301e493` | Rebinding a retained symlink replays an edit already consumed through the physical target. |
 | [242-17965-5bdb469](242-17965-5bdb469/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `5bdb469` | Polling stops reporting file edits after a temporary loss of directory read permission. |
 | [243-17965-5bdb469](243-17965-5bdb469/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `5bdb469` | Polling emits changes for an unchanged directory registered as a missing dependency. |
+| [244-17831-697f46d](244-17831-697f46d/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `697f46d` | Swapping the destinations of two retained symlinks replays a consumed edit during re-registration. |
+| [245-17831-697f46d](245-17831-697f46d/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `697f46d` | A retained symlink replays a consumed event when its new chain includes an already watched hop. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
