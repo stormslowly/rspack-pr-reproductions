@@ -246,6 +246,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [239-17831-301e493](239-17831-301e493/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `301e493` | Adding a symlink to an already watched target changes how its deletion is classified. |
 | [240-17831-301e493](240-17831-301e493/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `301e493` | An initially dangling directory symlink invalidates the unchanged parent of its target. |
 | [241-17831-301e493](241-17831-301e493/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `301e493` | Rebinding a retained symlink replays an edit already consumed through the physical target. |
+| [242-17965-5bdb469](242-17965-5bdb469/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `5bdb469` | Polling stops reporting file edits after a temporary loss of directory read permission. |
+| [243-17965-5bdb469](243-17965-5bdb469/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `5bdb469` | Polling emits changes for an unchanged directory registered as a missing dependency. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
