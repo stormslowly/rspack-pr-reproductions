@@ -32,3 +32,15 @@ node verify.mjs "$base" "$head"
 ```
 
 If the two worktrees already exist at these revisions, skip the worktree creation commands. The verifier succeeds when it reproduces the difference. Both revisions receive a 50 ms poll interval and a 20 ms aggregate timeout. The merge base ignores the interval and uses native notifications. The PR uses polling.
+
+## Rechecked on e5e92fe
+
+The same probe and verifier reproduce the missed edit on `e5e92fe53d26ac7819bb1341e9408a07483af222` against the same merge base. The new [timer registration](https://github.com/web-infra-dev/rspack/blob/e5e92fe53d26ac7819bb1341e9408a07483af222/crates/rspack_watcher/src/event_source/poll.rs#L209-L215) still skips the released directory.
+
+Use the worktrees and build settings from [case 249](../249-17965-e5e92fe/CLAUDE_REPRO_STEPS.md#reproduce). Run from this directory as an unprivileged user, updating only the revision check in a copy of the build script.
+
+```sh
+sed 's/5bdb469e01e759f47cdcc9870dfe9ae783f3501e/e5e92fe53d26ac7819bb1341e9408a07483af222/' build.sh > build-reviewed.sh
+bash build-reviewed.sh "$base" "$head"
+node verify.mjs "$base" "$head"
+```
