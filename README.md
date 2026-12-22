@@ -257,6 +257,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [250-17831-f907f0e](250-17831-f907f0e/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f907f0e` | Injecting a change for an existing file symlink in a watched directory no longer invalidates the directory. |
 | [251-17831-f907f0e](251-17831-f907f0e/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f907f0e` | An injected virtual child of a nested directory symlink also invalidates its independently watched outer alias. |
 | [252-17831-f907f0e](252-17831-f907f0e/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f907f0e` | An injected event through an unreachable symlink reports a removal for an unrelated missing dependency. |
+| [253-17965-2edb8d4](253-17965-2edb8d4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `2edb8d4` | Parent polling keeps discarding slower child scans after read permission returns. |
+| [254-17965-2edb8d4](254-17965-2edb8d4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `2edb8d4` | Checking for unreadable directories after every scan slows native watch registration even with polling off. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
