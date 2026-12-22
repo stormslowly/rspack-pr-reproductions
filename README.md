@@ -259,6 +259,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [252-17831-f907f0e](252-17831-f907f0e/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `f907f0e` | An injected event through an unreachable symlink reports a removal for an unrelated missing dependency. |
 | [253-17965-2edb8d4](253-17965-2edb8d4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `2edb8d4` | Parent polling keeps discarding slower child scans after read permission returns. |
 | [254-17965-2edb8d4](254-17965-2edb8d4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `2edb8d4` | Checking for unreadable directories after every scan slows native watch registration even with polling off. |
+| [255-17965-c9a1877](255-17965-c9a1877/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `c9a1877` | Polling misses the deletion of a newly registered file read during a rebuild. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
