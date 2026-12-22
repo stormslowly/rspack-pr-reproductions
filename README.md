@@ -241,6 +241,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [234-17831-136dacb](234-17831-136dacb/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `136dacb` | A virtual change through a directory alias is replayed when its unchanged physical directory is added later. |
 | [235-17831-d473e07](235-17831-d473e07/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `d473e07` | A retained file symlink continues to invalidate the build when its logical path becomes ignored. |
 | [236-17831-d473e07](236-17831-d473e07/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `d473e07` | A context file symlink adds the external target and its unrelated siblings to the public timestamp table. |
+| [237-17831-e5578a6](237-17831-e5578a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `e5578a6` | Deleting a symlink target reports the link as changed when the context was registered first. |
+| [238-17831-e5578a6](238-17831-e5578a6/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `e5578a6` | An initially dangling file symlink invalidates the unchanged directory of its absent target. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
