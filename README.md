@@ -264,6 +264,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [257-17831-33c4652](257-17831-33c4652/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `33c4652` | A non-UTF-8 symlink destination aborts registration even when an ignore function excludes the link. |
 | [258-17831-33c4652](258-17831-33c4652/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `33c4652` | A file symlink retargeted to the same path with a trailing slash retains an unreachable target. |
 | [259-17965-04ef29d](259-17965-04ef29d/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `04ef29d` | Moving a generated file from missing to files between polls emits a false deletion batch. |
+| [260-17965-e99ec92](260-17965-e99ec92/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `e99ec92` | A deferred missing check emits a false deletion when a file is promoted during a poll and its parent temporarily lacks search permission. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
