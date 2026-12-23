@@ -266,6 +266,8 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [259-17965-04ef29d](259-17965-04ef29d/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `04ef29d` | Moving a generated file from missing to files between polls emits a false deletion batch. |
 | [260-17965-e99ec92](260-17965-e99ec92/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `e99ec92` | A deferred missing check emits a false deletion when a file is promoted during a poll and its parent temporarily lacks search permission. |
 | [261-17965-fefe672](261-17965-fefe672/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `fefe672` | A genuine pre-registration deletion is lost after temporary EACCES in both native and polling modes. |
+| [262-18043-afe2ed4](262-18043-afe2ed4/CLAUDE_REPRO_STEPS.md) | [#18043](https://github.com/web-infra-dev/rspack/pull/18043) | `afe2ed4` | Promoting a missing dependency drops a deletion before the first scan. |
+| [263-18043-afe2ed4](263-18043-afe2ed4/CLAUDE_REPRO_STEPS.md) | [#18043](https://github.com/web-infra-dev/rspack/pull/18043) | `afe2ed4` | A delayed initial scan reports an unchanged file after overlapping missing and file subscriptions. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
