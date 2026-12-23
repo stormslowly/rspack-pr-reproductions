@@ -38,3 +38,14 @@ HEAD [beforeWatch=true]: linkedDir=true projectedFile=true notified=true
 HEAD [beforeWatch=false]: linkedDir=false projectedFile=false notified=false
 VERIFIED: directory symlink created after initial watch() is never followed on HEAD
 ```
+
+## Rechecked on 528e7e3
+
+Re-verified on Linux `5.15.120.bsk.3-amd64`, Node.js `v22.16.0`, `rustc 1.102.0-nightly (8eb778d04 2026-11-12)` against merge base `1c850d5af338b963cb3a8fcec53093f207f4920d` and PR #17832 head `528e7e3831d8ae2bdc14d8954e5b2d727c07f627`. The failure reproduces identically:
+
+```text
+BASE [beforeWatch=true]: linkedDir=false projectedFile=false notified=false
+HEAD [beforeWatch=true]: linkedDir=true projectedFile=true notified=true
+HEAD [beforeWatch=false]: linkedDir=false projectedFile=false notified=false
+VERIFIED: directory symlink created after initial watch() is never followed on HEAD
+```
