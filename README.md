@@ -275,6 +275,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [268-17965-6999de4](268-17965-6999de4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `6999de4` | Polling misses a generated dependency deleted and registered before the next scan. |
 | [269-17965-c2713cc](269-17965-c2713cc/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `c2713cc` | Polling misses a symlink switch between equal-mtime targets and reports edits to an unfollowed target. |
 | [270-17966-b313158](270-17966-b313158/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `b313158` | Folding direct macOS watches loses a queued deletion and keeps the old file timestamp. |
+| [271-17966-2b38b57](271-17966-2b38b57/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `2b38b57` | Narrowing a recursive macOS watch loses a retained file’s queued deletion. Includes the reverse transition from case 270. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
