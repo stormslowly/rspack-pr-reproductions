@@ -271,6 +271,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [264-17966-25f51e9](264-17966-25f51e9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `25f51e9` | Renaming a folded ancestor directory drops removal events and leaves stale time info on macOS. |
 | [265-17966-25f51e9](265-17966-25f51e9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `25f51e9` | Deleting a symlinked directory is missed when its canonical target is under a folded recursive root on macOS. |
 | [266-17966-25f51e9](266-17966-25f51e9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `25f51e9` | `reduce_plan` skips active auxiliary parent watches with empty values and over-merges into shared ancestors on macOS. |
+| [267-17965-6999de4](267-17965-6999de4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `6999de4` | Without polling, an edit before registration produces no invalidation when the initial listing succeeds but the file stat returns EACCES. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
