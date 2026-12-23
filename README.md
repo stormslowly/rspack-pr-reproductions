@@ -277,6 +277,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [270-17966-b313158](270-17966-b313158/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `b313158` | Folding direct macOS watches loses a queued deletion and keeps the old file timestamp. |
 | [271-17966-2b38b57](271-17966-2b38b57/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `2b38b57` | Narrowing a recursive macOS watch loses a retained file’s queued deletion. Includes the reverse transition from case 270. |
 | [272-17966-2b38b57](272-17966-2b38b57/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `2b38b57` | Renaming a folded macOS directory by case alone causes later edits to go unnoticed. |
+| [273-17966-b0979a9](273-17966-b0979a9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `b0979a9` | Files created in already-watched macOS directories while the plan folds into a recursive parent never reach the watcher; no delayed callback needed. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
