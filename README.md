@@ -268,6 +268,9 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [261-17965-fefe672](261-17965-fefe672/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `fefe672` | A genuine pre-registration deletion is lost after temporary EACCES in both native and polling modes. |
 | [262-18043-afe2ed4](262-18043-afe2ed4/CLAUDE_REPRO_STEPS.md) | [#18043](https://github.com/web-infra-dev/rspack/pull/18043) | `afe2ed4` | Promoting a missing dependency drops a deletion before the first scan. |
 | [263-18043-afe2ed4](263-18043-afe2ed4/CLAUDE_REPRO_STEPS.md) | [#18043](https://github.com/web-infra-dev/rspack/pull/18043) | `afe2ed4` | A delayed initial scan reports an unchanged file after overlapping missing and file subscriptions. |
+| [264-17966-25f51e9](264-17966-25f51e9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `25f51e9` | Renaming a folded ancestor directory drops removal events and leaves stale time info on macOS. |
+| [265-17966-25f51e9](265-17966-25f51e9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `25f51e9` | Deleting a symlinked directory is missed when its canonical target is under a folded recursive root on macOS. |
+| [266-17966-25f51e9](266-17966-25f51e9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `25f51e9` | `reduce_plan` skips active auxiliary parent watches with empty values and over-merges into shared ancestors on macOS. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
