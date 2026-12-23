@@ -280,6 +280,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [273-17966-b0979a9](273-17966-b0979a9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `b0979a9` | Files created in already-watched macOS directories while the plan folds into a recursive parent never reach the watcher; no delayed callback needed. |
 | [274-17831-d27fa7d](274-17831-d27fa7d/CLAUDE_REPRO_STEPS.md) | [#17831](https://github.com/web-infra-dev/rspack/pull/17831) | `d27fa7d` | With polling enabled, one write to a file symlink target produces two separate batches for its watched context. |
 | [275-17966-b0979a9](275-17966-b0979a9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `b0979a9` | Replacing a folded macOS directory with a symlink disables a separate recursive watch on the symlink target. |
+| [276-17966-ba2ccd1](276-17966-ba2ccd1/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `ba2ccd1` | Replacing a folded package directory with a symlink to an empty directory emits a spurious watcher error for the last missing child. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
