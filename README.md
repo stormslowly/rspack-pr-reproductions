@@ -273,6 +273,7 @@ pull requests. Case directories use `NN-PR_ID-SHORT_COMMIT_ID`.
 | [266-17966-25f51e9](266-17966-25f51e9/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `25f51e9` | `reduce_plan` skips active auxiliary parent watches with empty values and over-merges into shared ancestors on macOS. |
 | [267-17965-6999de4](267-17965-6999de4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `6999de4` | Without polling, an edit before registration produces no invalidation when the initial listing succeeds but the file stat returns EACCES. |
 | [268-17965-6999de4](268-17965-6999de4/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `6999de4` | Polling misses a generated dependency deleted and registered before the next scan. |
+| [269-17965-c2713cc](269-17965-c2713cc/CLAUDE_REPRO_STEPS.md) | [#17965](https://github.com/web-infra-dev/rspack/pull/17965) | `c2713cc` | Polling misses a symlink switch between equal-mtime targets and reports edits to an unfollowed target. |
 
 At `3951788`, all four compiler scenarios in case 130 rebuild to the new contents with the integrated scanner.
 
