@@ -391,3 +391,4 @@ After merging `#17401` (`4d05e41`), [case 172](172-17383-a880376/CLAUDE_REPRO_ST
 ### PR 17408 at d539a0c
 
 [Case 176](176-17408-1fa1c16/CLAUDE_REPRO_STEPS.md#rechecked-on-d539a0c) passed on both revisions for both `retained` and `dir-to-missing` modes on Linux. [Case 177](177-17408-d539a0c/CLAUDE_REPRO_STEPS.md) reproduced in three consecutive runs on `d539a0c`.
+| [277-17966-a14850d](277-17966-a14850d/CLAUDE_REPRO_STEPS.md) | [#17966](https://github.com/web-infra-dev/rspack/pull/17966) | `a14850d` | Retained macOS files lose queued deletions at the new 20 → 21 and 21 → 1 watch transitions. |
