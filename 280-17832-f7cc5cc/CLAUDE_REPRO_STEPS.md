@@ -60,3 +60,13 @@ HEAD [beforeWatch=true]: linkedDir=true projectedFile=true notified=true
 HEAD [beforeWatch=false]: linkedDir=false projectedFile=false notified=false
 VERIFIED: directory symlink created after initial watch() is never followed on HEAD
 ```
+
+## Rechecked on dfda15f
+
+Re-verified on Linux `5.15.120.bsk.3-amd64`, Node.js `v22.16.0`, `rustc 1.102.0-nightly (8eb778d04 2026-11-12)` against PR #17832 head `dfda15f0cf724b422551c2f3126ec9be001f038c`. Fixed:
+
+```text
+BASE [beforeWatch=true]: linkedDir=false projectedFile=false notified=false
+HEAD [beforeWatch=true]: linkedDir=true projectedFile=true notified=true
+HEAD [beforeWatch=false]: linkedDir=true projectedFile=true notified=true
+```
