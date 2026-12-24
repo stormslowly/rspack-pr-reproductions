@@ -43,3 +43,14 @@ HEAD [pinFile=false]: agg=[] raw=[]
 HEAD [pinFile=true]: agg=["ctx"] raw=["change:ctx/linked","change:ctx/linked/old.js"]
 VERIFIED: re-watching a file-pinned directory emits spurious raw changes for untouched files inside followed symlink targets on HEAD
 ```
+
+## Rechecked on cdbc305
+
+Re-verified on Linux `5.15.120.bsk.3-amd64`, Node.js `v22.16.0`, `rustc 1.102.0-nightly (8eb778d04 2026-11-12)` against PR #17832 head `cdbc3057ac757b33540de1c18c67f9427f6672a3`. Fixed (`HEAD [pinFile=true]` now emits zero spurious events, matching Watchpack):
+
+```text
+BASE [pinFile=false]: agg=[] raw=[]
+BASE [pinFile=true]: agg=["ctx"] raw=["change:ctx/linked"]
+HEAD [pinFile=false]: agg=[] raw=[]
+HEAD [pinFile=true]: agg=[] raw=[]
+```

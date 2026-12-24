@@ -54,3 +54,13 @@ HEAD [replaceWithRealDir=false]: hasOld=false hasNew=true notifiedNew=true phant
 HEAD [replaceWithRealDir=true]: hasOld=true hasNew=false notifiedNew=false phantomOld=true
 VERIFIED: replacing followed directory symlink with real directory leaves DirNode stuck on old target on HEAD
 ```
+
+## Rechecked on cdbc305
+
+Re-verified on Linux `5.15.120.bsk.3-amd64`, Node.js `v22.16.0`, `rustc 1.102.0-nightly (8eb778d04 2026-11-12)` against PR #17832 head `cdbc3057ac757b33540de1c18c67f9427f6672a3`. Fixed:
+
+```text
+BASE [replaceWithRealDir=true]: hasOld=false hasNew=true notifiedNew=true phantomOld=false
+HEAD [replaceWithRealDir=false]: hasOld=false hasNew=true notifiedNew=true phantomOld=false
+HEAD [replaceWithRealDir=true]: hasOld=false hasNew=true notifiedNew=true phantomOld=false
+```
