@@ -422,3 +422,4 @@ After merging `#17401` (`4d05e41`), [case 172](172-17383-a880376/CLAUDE_REPRO_ST
 | [305-18134-4d81a7e](305-18134-4d81a7e/CLAUDE_REPRO_STEPS.md) | [#18134](https://github.com/web-infra-dev/rspack/pull/18134) | `4d81a7e` | Permission recovery notifies before the existing files are scanned. |
 | [306-18134-4d81a7e](306-18134-4d81a7e/CLAUDE_REPRO_STEPS.md) | [#18134](https://github.com/web-infra-dev/rspack/pull/18134) | `4d81a7e` | A macOS rename destination becomes Change instead of Create. |
 | [307-18134-4d81a7e](307-18134-4d81a7e/CLAUDE_REPRO_STEPS.md) | [#18134](https://github.com/web-infra-dev/rspack/pull/18134) | `4d81a7e` | Unrelated watched directories slow down ordinary file notifications. |
+| [308-18134-f038c7d](308-18134-f038c7d/CLAUDE_REPRO_STEPS.md) | [#18134](https://github.com/web-infra-dev/rspack/pull/18134) | `f038c7d` | Coalescing a create with a handled removal sweeps the replacement directory again and emits a second aggregate. |
