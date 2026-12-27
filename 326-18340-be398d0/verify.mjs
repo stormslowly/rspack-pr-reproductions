@@ -20,7 +20,7 @@ for (const [path, sha] of [
   mkdirSync(dir, { recursive: true });
   const name = "missing_type_swap_18340";
   const source = join(dir, name + ".rs");
-  const target = join(cwd, "target");
+  const target = join(cwd, "target", "clean");
   copyFileSync(new URL("probe.rs", import.meta.url), source, constants.COPYFILE_EXCL);
   try {
     execFileSync("cargo", [
@@ -30,7 +30,8 @@ for (const [path, sha] of [
   } finally {
     unlinkSync(source);
   }
-  for (const mode of ["plain", "delay"]) {
+  const modes = process.platform === "darwin" ? ["native"] : ["plain", "delay"];
+  for (const mode of modes) {
     const output = run(join(target, "debug/examples", name), mode);
     console.log(sha, mode, output);
     const events = Object.fromEntries(output.split("\n").map(line => {
@@ -42,7 +43,7 @@ for (const [path, sha] of [
     const raw = events.swap.filter(e => /^(remove|change):config$/.test(e))
       .filter((e, i, all) => e !== all[i - 1]);
     const cycle = ["remove:config", "change:config"];
-    assert.deepEqual(raw, path === head && mode === "delay" ? [...cycle, ...cycle] : cycle);
+    assert.deepEqual(raw, path === head && mode !== "plain" ? [...cycle, ...cycle] : cycle);
     assert(events.swap.includes("changed:config"));
     assert(!events.swap.includes("deleted:config"));
     assert.deepEqual(events.remove, ["remove:config", "deleted:config"]);

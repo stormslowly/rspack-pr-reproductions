@@ -60,7 +60,9 @@ impl EventHandler for Recorder {
 #[tokio::main(flavor = "current_thread")]
 async fn main() {
     use std::sync::atomic::{AtomicBool, Ordering};
-    let gated = std::env::args().nth(1).unwrap() == "delay";
+    let mode = std::env::args().nth(1).unwrap();
+    let gated = mode == "delay";
+    let native = mode == "native";
     let temp = tempfile::tempdir().unwrap();
     let root = temp.path().canonicalize().unwrap().assert_utf8();
     let parent = root.join("src");
@@ -91,7 +93,11 @@ async fn main() {
             aggregate_timeout: Some(50),
             ..Default::default()
         },
-        ignored,
+        if native {
+            FsWatcherIgnored::None
+        } else {
+            ignored
+        },
     );
     let rec = Recorder::default();
     watcher
@@ -104,7 +110,10 @@ async fn main() {
             Box::new(rec.clone()),
         )
         .await;
-    let settle = Duration::from_millis(500);
+    let settle = Duration::from_millis(if native { 1800 } else { 500 });
+    if native {
+        sleep(Duration::from_millis(500)).await;
+    }
     fs::write(&path, "file").unwrap();
     sleep(settle).await;
     rec.drain("initial");
